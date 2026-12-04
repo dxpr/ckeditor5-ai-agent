@@ -20,7 +20,7 @@ note: This project is not part of CKEditor premium, it is a free plugin created 
 
 🌐 `AI Agent` uses **retrieval-augmented generation (RAG)** and in-context learning to seamlessly integrate external web content into prompts.
 
-🤖 Natively supports <!-- BEGIN_MODEL_COUNT -->602<!-- END_MODEL_COUNT --> models, with additional support for any self-hosted model via Ollama.
+🤖 Natively supports <!-- BEGIN_MODEL_COUNT -->603<!-- END_MODEL_COUNT --> models, with additional support for any self-hosted model via Ollama.
 
 ![image](https://github.com/dxpr/ckeditor5-ai-agent/blob/1.x/sample/images/toolbar-switching.gif)
 Video of AI Agent returning optimal HTML structure based on what is available in the toolbar, when a user prompt is "incorrect". After switching the editor configuration from "Full HTML" to "Basic HTML," an unordered list is generated instead of a table, using bold and normal-weight text to simulate some table-like structure.
@@ -595,14 +595,15 @@ yarn dll:serve
 | tencent/hy-mt2-7b | tencent/hy3 | tencent/hy4 | tencent/hy4-flash |
 | tencent/hy4-preview | thedrummer/cydonia-24b-v4.1 | thedrummer/skyfall-36b-v2 | thedrummer/unslopnemo-12b |
 | thinkingmachines/inkling | thinkingmachines/inkling-2-mini | thinkingmachines/inkling-2-small | thinkingmachines/inkling-small |
-| thinkingmachines/inkling-small:batch | typesafe/jev-router | upstage/solar-mini-4-5 | upstage/solar-pro4 |
-| upstage/solar-pro-4-contributor | cognitivecomputations/dolphin-mistral-24b-venice-edition | writer/palmyra-x5 | ~x-ai/grok-latest |
-| xiaomi/mimo-v2.6-flash | xiaomi/mimo-v2.6-flash-mopd | xiaomi/mimo-v2.6-pro | xiaomi/mimo-v2.6-pro-ultraspeed |
-| z-ai/glm-4.5 | z-ai/glm-4.5-air | z-ai/glm-4.5v | z-ai/glm-4.6 |
-| z-ai/glm-4.6v | z-ai/glm-4.7 | z-ai/glm-4.7-flash | z-ai/glm-5 |
-| z-ai/glm-5-turbo | z-ai/glm-5.1 | z-ai/glm-5.2 | z-ai/glm-5.3 |
-| z-ai/glm-5.3:batch | z-ai/glm-5.3-flash | z-ai/glm-5.3-flash:batch | z-ai/glm-5.3-flash:tee |
-| z-ai/glm-5.3-flashx | z-ai/glm-5.3-flashx-legal | z-ai/glm-5.3-prime | z-ai/glm-5.4 |
-| z-ai/glm-5v-turbo | ~z-ai/glm-flash-latest | ~z-ai/glm-flash-latest:tee | ~z-ai/glm-latest |
+| thinkingmachines/inkling-small:batch | tngtech/deepseek-r1t2-chimera | typesafe/jev-router | upstage/solar-mini-4-5 |
+| upstage/solar-pro4 | upstage/solar-pro-4-contributor | cognitivecomputations/dolphin-mistral-24b-venice-edition | writer/palmyra-x5 |
+| ~x-ai/grok-latest | xiaomi/mimo-v2.6-flash | xiaomi/mimo-v2.6-flash-mopd | xiaomi/mimo-v2.6-pro |
+| xiaomi/mimo-v2.6-pro-ultraspeed | z-ai/glm-4.5 | z-ai/glm-4.5-air | z-ai/glm-4.5v |
+| z-ai/glm-4.6 | z-ai/glm-4.6v | z-ai/glm-4.7 | z-ai/glm-4.7-flash |
+| z-ai/glm-5 | z-ai/glm-5-turbo | z-ai/glm-5.1 | z-ai/glm-5.2 |
+| z-ai/glm-5.3 | z-ai/glm-5.3:batch | z-ai/glm-5.3-flash | z-ai/glm-5.3-flash:batch |
+| z-ai/glm-5.3-flash:tee | z-ai/glm-5.3-flashx | z-ai/glm-5.3-flashx-legal | z-ai/glm-5.3-prime |
+| z-ai/glm-5.4 | z-ai/glm-5v-turbo | ~z-ai/glm-flash-latest | ~z-ai/glm-flash-latest:tee |
+| ~z-ai/glm-latest |  |  |  |
 
 <!-- END_MODEL_TABLE -->

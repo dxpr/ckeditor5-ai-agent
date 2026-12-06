@@ -20,7 +20,7 @@ note: This project is not part of CKEditor premium, it is a free plugin created 
 
 🌐 `AI Agent` uses **retrieval-augmented generation (RAG)** and in-context learning to seamlessly integrate external web content into prompts.
 
-🤖 Natively supports <!-- BEGIN_MODEL_COUNT -->606<!-- END_MODEL_COUNT --> models, with additional support for any self-hosted model via Ollama.
+🤖 Natively supports <!-- BEGIN_MODEL_COUNT -->598<!-- END_MODEL_COUNT --> models, with additional support for any self-hosted model via Ollama.
 
 ![image](https://github.com/dxpr/ckeditor5-ai-agent/blob/1.x/sample/images/toolbar-switching.gif)
 Video of AI Agent returning optimal HTML structure based on what is available in the toolbar, when a user prompt is "incorrect". After switching the editor configuration from "Full HTML" to "Basic HTML," an unordered list is generated instead of a table, using bold and normal-weight text to simulate some table-like structure.
@@ -531,22 +531,20 @@ yarn dll:serve
 | meta/muse-spark-1.1 | meta/muse-spark-1.2 | meta/muse-spark-1.2-contributor | meta/muse-spark-1.3 |
 | meta/muse-spark-1.3-contributor | meta/muse-spark-open | meta/muse-wonder | microsoft/phi-4 |
 | minimax/minimax-m2.5 | minimax/minimax-m2.7 | minimax/minimax-m3 | minimax/minimax-m3:batch |
-| minimax/minimax-m3.1-flash | minimax/minimax-m4 | mistralai/mistral-large | mistralai/mistral-large-2407 |
-| mistralai/codestral-2508 | mistralai/codestral-2508:batch | mistralai/devstral-2512 | mistralai/ministral-14b-2512 |
-| mistralai/ministral-3b-2512 | mistralai/ministral-8b-2512 | mistralai/ministral-8b-2512:batch | mistralai/mistral-large-2512 |
-| mistralai/mistral-large-2512:batch | mistralai/mistral-large-4-0 | mistralai/mistral-medium-3-5 | mistralai/mistral-medium-3-5:batch |
-| mistralai/mistral-nemo | mistralai/mistral-small-24b-instruct-2501 | mistralai/mistral-small-3.1-24b-instruct | mistralai/mistral-small-3.2-24b-instruct |
-| mistralai/mistral-small-2603 | mistralai/mistral-small-2603:batch | mistralai/mixtral-8x22b-instruct | mistralai/pixtral-large-2502 |
-| mistralai/mistral-saba | mistralai/voxtral-small-24b-2507 | moonshotai/kimi-k2.5 | moonshotai/kimi-k2.6 |
-| moonshotai/kimi-k2.7-code | moonshotai/kimi-k3 | moonshotai/kimi-k3:batch | moonshotai/kimi-k3.1-pro |
-| moonshotai/kimi-k3.1-pro:batch | ~moonshotai/kimi-latest | ~moonshotai/kimi-pro-latest | morph/morph-v3-fast |
-| morph/morph-v3-fast:batch | morph/morph-v3-large | morph/morph-v3-large:batch | motif-technologies/motif-3 |
-| gryphe/mythomax-l2-13b | nousresearch/hermes-4-405b | nvidia/nemotron-3-nano-30b-a3b | nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free |
-| nvidia/nemotron-3-super-120b-a12b | nvidia/nemotron-3-ultra-550b-a55b | nvidia/nemotron-3-ultra-550b-a55b:free | nvidia/nemotron-3.5-lightning |
-| nvidia/nemotron-3.5-lightning:free | nvidia/nemotron-3.5-super-vl | nvidia/nemotron-3.5-super-vl:free | nvidia/switchyard |
-| ~openai/gpt-astra-latest | openai/gpt-audio | openai/gpt-audio-mini | openai/gpt-chat-latest |
-| ~openai/gpt-luna-latest | ~openai/gpt-mini-latest | ~openai/gpt-sol-latest | ~openai/gpt-terra-latest |
-| openai/gpt-3.5-turbo-0613 | openai/gpt-3.5-turbo-16k | openai/gpt-4 | openai/gpt-4.1 |
+| minimax/minimax-m3.1-flash | minimax/minimax-m4 | mistralai/codestral-2508 | mistralai/codestral-2508:batch |
+| mistralai/ministral-14b-2512 | mistralai/ministral-3b-2512 | mistralai/ministral-8b-2512 | mistralai/ministral-8b-2512:batch |
+| mistralai/mistral-large-2512 | mistralai/mistral-large-2512:batch | mistralai/mistral-large-4-0 | mistralai/mistral-medium-3-5 |
+| mistralai/mistral-medium-3-5:batch | mistralai/mistral-nemo | mistralai/mistral-small-24b-instruct-2501 | mistralai/mistral-small-3.1-24b-instruct |
+| mistralai/mistral-small-3.2-24b-instruct | mistralai/mistral-small-2603 | mistralai/mistral-small-2603:batch | mistralai/pixtral-large-2502 |
+| mistralai/voxtral-small-24b-2507 | moonshotai/kimi-k2.5 | moonshotai/kimi-k2.6 | moonshotai/kimi-k2.7-code |
+| moonshotai/kimi-k3 | moonshotai/kimi-k3:batch | moonshotai/kimi-k3.1-pro | moonshotai/kimi-k3.1-pro:batch |
+| ~moonshotai/kimi-latest | ~moonshotai/kimi-pro-latest | morph/morph-v3-fast | morph/morph-v3-fast:batch |
+| morph/morph-v3-large | morph/morph-v3-large:batch | motif-technologies/motif-3 | gryphe/mythomax-l2-13b |
+| nousresearch/hermes-4-405b | nvidia/nemotron-3-nano-30b-a3b | nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free | nvidia/nemotron-3-super-120b-a12b |
+| nvidia/nemotron-3-ultra-550b-a55b | nvidia/nemotron-3-ultra-550b-a55b:free | nvidia/nemotron-3.5-lightning | nvidia/nemotron-3.5-lightning:free |
+| nvidia/nemotron-3.5-super-vl | nvidia/nemotron-3.5-super-vl:free | nvidia/switchyard | ~openai/gpt-astra-latest |
+| openai/gpt-audio | openai/gpt-audio-mini | openai/gpt-chat-latest | ~openai/gpt-luna-latest |
+| ~openai/gpt-mini-latest | ~openai/gpt-sol-latest | ~openai/gpt-terra-latest | openai/gpt-4.1 |
 | openai/gpt-4.1:batch | openai/gpt-4.1-mini | openai/gpt-4.1-mini:batch | openai/gpt-4.1-nano |
 | openai/gpt-4o | openai/gpt-4o-2024-05-13 | openai/gpt-4o-2024-08-06 | openai/gpt-4o-2024-11-20 |
 | openai/gpt-4o:batch | openai/gpt-4o-mini | openai/gpt-4o-mini-2024-07-18 | openai/gpt-4o-mini:batch |

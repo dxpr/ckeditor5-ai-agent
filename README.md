@@ -500,7 +500,7 @@ yarn dll:serve
 | anthropic/claude-opus-5.5:batch | ~anthropic/claude-opus-latest | anthropic/claude-sonnet-4.5 | anthropic/claude-sonnet-4.6 |
 | anthropic/claude-sonnet-4.6:batch | anthropic/claude-sonnet-5 | anthropic/claude-sonnet-5:batch | anthropic/claude-sonnet-5.5 |
 | anthropic/claude-sonnet-5.5:batch | ~anthropic/claude-sonnet-latest | openrouter/auto-code | openrouter/auto |
-| openrouter/auto-beta | baidu/ernie-5.5-flash-preview:free | baidu/ernie-light-dt-1.0-intl | openrouter/bodybuilder |
+| openrouter/auto-beta | baidu/ernie-5.5-flash-preview | baidu/ernie-light-dt-1.0-intl | openrouter/bodybuilder |
 | bytedance-seed/seed-2-1-turbo | bytedance-seed/seed-2.0-lite | bytedance-seed/seed-2.0-mini | bytedance/ui-tars-1.5-7b |
 | cohere/command-a | cohere/command-a-plus | cohere/command-r-08-2024 | cohere/command-r-plus-08-2024 |
 | cohere/command-r7b-12-2024 | ~deepseek/deepseek-flash-latest | ~deepseek/deepseek-flash-latest:tee | ~deepseek/deepseek-pro-latest |

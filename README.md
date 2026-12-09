@@ -20,7 +20,7 @@ note: This project is not part of CKEditor premium, it is a free plugin created 
 
 🌐 `AI Agent` uses **retrieval-augmented generation (RAG)** and in-context learning to seamlessly integrate external web content into prompts.
 
-🤖 Natively supports <!-- BEGIN_MODEL_COUNT -->605<!-- END_MODEL_COUNT --> models, with additional support for any self-hosted model via Ollama.
+🤖 Natively supports <!-- BEGIN_MODEL_COUNT -->610<!-- END_MODEL_COUNT --> models, with additional support for any self-hosted model via Ollama.
 
 ![image](https://github.com/dxpr/ckeditor5-ai-agent/blob/1.x/sample/images/toolbar-switching.gif)
 Video of AI Agent returning optimal HTML structure based on what is available in the toolbar, when a user prompt is "incorrect". After switching the editor configuration from "Full HTML" to "Basic HTML," an unordered list is generated instead of a table, using bold and normal-weight text to simulate some table-like structure.
@@ -488,47 +488,48 @@ yarn dll:serve
 | | | | |
 |---|---|---|---|
 | aion-labs/aion-3.5 | aion-labs/aion-3.5-mini | aion-labs/aion-2.0 | aion-labs/aion-3.0 |
-| aion-labs/aion-3.0-mini | aion-labs/aion-rp-llama-3.1-8b | amazon/ergo-1.0 | amazon/nova-2-lite-v1 |
-| amazon/nova-lite-v1 | amazon/nova-micro-v1 | amazon/nova-pro-v1 | anthropic/claude-fable-5 |
-| anthropic/claude-fable-5:batch | anthropic/claude-fable-5.1 | anthropic/claude-fable-5.1:batch | anthropic/claude-fable-5.2 |
-| anthropic/claude-fable-5.2:batch | ~anthropic/claude-fable-latest | anthropic/claude-haiku-4.5 | anthropic/claude-haiku-4.5:batch |
-| anthropic/claude-haiku-5.5 | anthropic/claude-haiku-5.5:batch | ~anthropic/claude-haiku-latest | anthropic/claude-mythos-5 |
-| anthropic/claude-mythos-5.1 | anthropic/claude-mythos-5.2 | anthropic/claude-opus-4.1 | anthropic/claude-opus-4.1:batch |
-| anthropic/claude-opus-4.5 | anthropic/claude-opus-4.5:batch | anthropic/claude-opus-4.6 | anthropic/claude-opus-4.6:batch |
-| anthropic/claude-opus-4.7 | anthropic/claude-opus-4.7:batch | anthropic/claude-opus-4.8 | anthropic/claude-opus-4.8:batch |
-| anthropic/claude-opus-5 | anthropic/claude-opus-5:batch | anthropic/claude-opus-5.5 | anthropic/claude-opus-5.5:batch |
-| ~anthropic/claude-opus-latest | anthropic/claude-sonnet-4.5 | anthropic/claude-sonnet-4.6 | anthropic/claude-sonnet-4.6:batch |
-| anthropic/claude-sonnet-5 | anthropic/claude-sonnet-5:batch | anthropic/claude-sonnet-5.5 | anthropic/claude-sonnet-5.5:batch |
-| ~anthropic/claude-sonnet-latest | openrouter/auto-code | openrouter/auto | openrouter/auto-beta |
-| baidu/ernie-5.5-flash-preview | baidu/ernie-light-dt-1.0-intl | openrouter/bodybuilder | bytedance-seed/seed-2-1-turbo |
-| bytedance-seed/seed-2.0-lite | bytedance-seed/seed-2.0-mini | bytedance/ui-tars-1.5-7b | cohere/command-a |
-| cohere/command-a-plus | cohere/command-r-08-2024 | cohere/command-r-plus-08-2024 | cohere/command-r7b-12-2024 |
-| ~deepseek/deepseek-flash-latest | ~deepseek/deepseek-flash-latest:tee | ~deepseek/deepseek-pro-latest | deepseek/deepseek-chat |
-| deepseek/deepseek-chat-v3-0324 | deepseek/deepseek-chat-v3.1 | deepseek/deepseek-v3.1-terminus | deepseek/deepseek-v3.2 |
-| deepseek/deepseek-v3.2-exp | deepseek/deepseek-v4-flash | deepseek/deepseek-v4-flash-0731 | deepseek/deepseek-v4-flash-0731:batch |
-| ~deepseek/deepseek-v4-flash-latest | deepseek/deepseek-v4-flash-vision-exp | deepseek/deepseek-v4-pro | deepseek/deepseek-v4-pro-0813 |
-| deepseek/deepseek-v4.1-flash | deepseek/deepseek-v4.1-flash:batch | deepseek/deepseek-v4.1-flash-1017 | deepseek/deepseek-v4.1-flash-1017:batch |
-| deepseek/deepseek-v4.1-flash-1017:tee | deepseek/deepseek-r1-0528 | elorian/glimpse | fireworks/ember-1 |
-| openrouter/free | google/gemini-2.5-flash-lite | google/gemini-2.5-pro-preview | google/gemini-3-flash-preview |
-| google/gemini-3-flash-preview:batch | google/gemini-3.1-flash-lite | google/gemini-3.1-flash-lite:batch | google/gemini-3.1-flash-lite-preview |
-| google/gemini-3.1-pro-preview | google/gemini-3.1-pro-preview:batch | google/gemini-3.1-pro-preview-customtools | google/gemini-3.5-flash |
-| google/gemini-3.5-flash:batch | google/gemini-3.5-flash-lite | google/gemini-3.5-flash-lite:batch | google/gemini-3.6-flash |
-| google/gemini-3.6-flash:batch | google/gemini-3.7-flash | google/gemini-3.7-flash:batch | google/gemini-3.8-flash |
-| google/gemini-3.8-flash:batch | google/gemini-4-argon | google/gemini-4-argon:batch | google/gemini-4-carbon |
-| google/gemini-4-carbon:batch | google/gemini-4-hydrogen | google/gemini-4-hydrogen:batch | google/gemini-4-neon |
-| google/gemini-4-neon:batch | ~google/gemini-carbon-latest | ~google/gemini-flash-latest | ~google/gemini-hydrogen-latest |
-| ~google/gemini-neon-latest | google/gemini-omni-1.1-flash | google/gemini-omni-1.2-flash | ~google/gemini-pro-latest |
-| google/gemma-2-27b-it | google/gemma-3-12b-it | google/gemma-3-27b-it | google/gemma-3-4b-it |
-| google/gemma-4-26b-a4b-it | google/gemma-4-26b-a4b-it:free | google/gemma-4-26b-a4b-it:tee | google/gemma-4-31b-it |
-| google/gemma-4-31b-it:free | google/lyria-3-clip-preview | google/lyria-3-pro-preview | google/gemini-2.5-flash-image |
-| google/gemini-3.1-flash-image-preview | google/gemini-3.1-flash-image | google/gemini-3.1-flash-lite-image | google/gemini-3.1-flash-lite-image:batch |
-| google/gemini-nano-banana-2.1 | google/gemini-nano-banana-2.1:batch | google/gemini-3-pro-image-preview | google/gemini-3-pro-image |
-| ibm-granite/granite-4.2-8b | inclusionai/ling-3.0-flash | inclusionai/ling-3.0-flash-vl | inclusionai/ling-3.1-flash |
-| inclusionai/ling-3.2-air | inclusionai/ling-3.2-flash | inclusionai/lingsante-3.1-air-vl | inference-net/schematron-v2-small |
-| inference-net/schematron-v2-turbo | kt/midm-k-3.0-pro | liquid/lfm-2.5-24b-a2b | liquid/lfm-3-1.7b |
-| liquid/lfm-3-1.7b:free | meta-llama/llama-3.1-70b-instruct | meta-llama/llama-3.1-8b-instruct | meta-llama/llama-3.2-3b-instruct |
-| meta-llama/llama-3.3-70b-instruct | meta-llama/llama-4-maverick | meta-llama/llama-4-scout | meta-llama/llama-guard-4-12b |
-| meta/muse-ember | meta/muse-glimmer-30b | meta/muse-glimmer-30b:batch | meta/muse-spark-1.1 |
+| aion-labs/aion-3.0-mini | aion-labs/aion-rp-llama-3.1-8b | amazon/ergo-1.0 | amazon/ergo-1.0:tee |
+| amazon/nova-2-lite-v1 | amazon/nova-lite-v1 | amazon/nova-micro-v1 | amazon/nova-pro-v1 |
+| anthropic/claude-fable-5 | anthropic/claude-fable-5:batch | anthropic/claude-fable-5.1 | anthropic/claude-fable-5.1:batch |
+| anthropic/claude-fable-5.2 | anthropic/claude-fable-5.2:batch | ~anthropic/claude-fable-latest | anthropic/claude-haiku-4.5 |
+| anthropic/claude-haiku-4.5:batch | anthropic/claude-haiku-5.5 | anthropic/claude-haiku-5.5:batch | ~anthropic/claude-haiku-latest |
+| anthropic/claude-mythos-5 | anthropic/claude-mythos-5.1 | anthropic/claude-mythos-5.2 | anthropic/claude-opus-4.1 |
+| anthropic/claude-opus-4.1:batch | anthropic/claude-opus-4.5 | anthropic/claude-opus-4.5:batch | anthropic/claude-opus-4.6 |
+| anthropic/claude-opus-4.6:batch | anthropic/claude-opus-4.7 | anthropic/claude-opus-4.7:batch | anthropic/claude-opus-4.8 |
+| anthropic/claude-opus-4.8:batch | anthropic/claude-opus-5 | anthropic/claude-opus-5:batch | anthropic/claude-opus-5.5 |
+| anthropic/claude-opus-5.5:batch | ~anthropic/claude-opus-latest | anthropic/claude-sonnet-4.5 | anthropic/claude-sonnet-4.6 |
+| anthropic/claude-sonnet-4.6:batch | anthropic/claude-sonnet-5 | anthropic/claude-sonnet-5:batch | anthropic/claude-sonnet-5.5 |
+| anthropic/claude-sonnet-5.5:batch | ~anthropic/claude-sonnet-latest | openrouter/auto-code | openrouter/auto |
+| openrouter/auto-beta | baidu/ernie-5.5-flash-preview | baidu/ernie-light-dt-1.0-intl | openrouter/bodybuilder |
+| bytedance-seed/seed-2-1-turbo | bytedance-seed/seed-2.0-lite | bytedance-seed/seed-2.0-mini | bytedance/ui-tars-1.5-7b |
+| cohere/command-a | cohere/command-a-plus | cohere/command-r-08-2024 | cohere/command-r-plus-08-2024 |
+| cohere/command-r7b-12-2024 | ~deepseek/deepseek-flash-latest | ~deepseek/deepseek-flash-latest:tee | ~deepseek/deepseek-pro-latest |
+| deepseek/deepseek-chat | deepseek/deepseek-chat-v3-0324 | deepseek/deepseek-chat-v3.1 | deepseek/deepseek-v3.1-terminus |
+| deepseek/deepseek-v3.2 | deepseek/deepseek-v3.2-exp | deepseek/deepseek-v4-flash | deepseek/deepseek-v4-flash-0731 |
+| deepseek/deepseek-v4-flash-0731:batch | ~deepseek/deepseek-v4-flash-latest | deepseek/deepseek-v4-flash-vision-exp | deepseek/deepseek-v4-pro |
+| deepseek/deepseek-v4-pro-0813 | deepseek/deepseek-v4.1-flash | deepseek/deepseek-v4.1-flash:batch | deepseek/deepseek-v4.1-flash-1017 |
+| deepseek/deepseek-v4.1-flash-1017:batch | deepseek/deepseek-v4.1-flash-1017:tee | deepseek/deepseek-r1-0528 | elorian/glimpse |
+| fireworks/ember-1 | openrouter/free | google/gemini-2.5-flash-lite | google/gemini-2.5-pro-preview |
+| google/gemini-3-flash-preview | google/gemini-3-flash-preview:batch | google/gemini-3.1-flash-lite | google/gemini-3.1-flash-lite:batch |
+| google/gemini-3.1-flash-lite-preview | google/gemini-3.1-pro-preview | google/gemini-3.1-pro-preview:batch | google/gemini-3.1-pro-preview-customtools |
+| google/gemini-3.5-flash | google/gemini-3.5-flash:batch | google/gemini-3.5-flash-lite | google/gemini-3.5-flash-lite:batch |
+| google/gemini-3.6-flash | google/gemini-3.6-flash:batch | google/gemini-3.7-flash | google/gemini-3.7-flash:batch |
+| google/gemini-3.8-flash | google/gemini-3.8-flash:batch | google/gemini-4-argon | google/gemini-4-argon:batch |
+| google/gemini-4-carbon | google/gemini-4-carbon:batch | google/gemini-4-hydrogen | google/gemini-4-hydrogen:batch |
+| google/gemini-4-neon | google/gemini-4-neon:batch | ~google/gemini-carbon-latest | ~google/gemini-flash-latest |
+| ~google/gemini-hydrogen-latest | ~google/gemini-neon-latest | google/gemini-omni-1.1-flash | google/gemini-omni-1.2-flash |
+| ~google/gemini-pro-latest | google/gemma-2-27b-it | google/gemma-3-12b-it | google/gemma-3-27b-it |
+| google/gemma-3-4b-it | google/gemma-4-26b-a4b-it | google/gemma-4-26b-a4b-it:free | google/gemma-4-26b-a4b-it:tee |
+| google/gemma-4-31b-it | google/gemma-4-31b-it:free | google/gemma-4-31b-it:tee | google/lyria-3-clip-preview |
+| google/lyria-3-pro-preview | google/gemini-2.5-flash-image | google/gemini-3.1-flash-image-preview | google/gemini-3.1-flash-image |
+| google/gemini-3.1-flash-lite-image | google/gemini-3.1-flash-lite-image:batch | google/gemini-nano-banana-2.1 | google/gemini-nano-banana-2.1:batch |
+| google/gemini-nano-banana-3 | google/gemini-3-pro-image-preview | google/gemini-3-pro-image | ibm-granite/granite-4.2-8b |
+| inclusionai/ling-3.0-flash | inclusionai/ling-3.0-flash-vl | inclusionai/ling-3.1-flash | inclusionai/ling-3.2-air |
+| inclusionai/ling-3.2-flash | inclusionai/lingsante-3.1-air-vl | inference-net/schematron-v2-small | inference-net/schematron-v2-turbo |
+| kt/midm-k-3.0-pro | liquid/lfm-2.5-24b-a2b | liquid/lfm-3-1.7b | liquid/lfm-3-1.7b:free |
+| meta-llama/llama-3.1-70b-instruct | meta-llama/llama-3.1-8b-instruct | meta-llama/llama-3.2-3b-instruct | meta-llama/llama-3.3-70b-instruct |
+| meta-llama/llama-4-maverick | meta-llama/llama-4-scout | meta-llama/llama-guard-4-12b | meta/muse-ember |
+| meta/muse-ember-1.1:free | meta/muse-glimmer-30b | meta/muse-glimmer-30b:batch | meta/muse-spark-1.1 |
 | meta/muse-spark-1.2 | meta/muse-spark-1.2-contributor | meta/muse-spark-1.3 | meta/muse-spark-1.3-contributor |
 | meta/muse-spark-open | meta/muse-wonder | microsoft/phi-4 | minimax/minimax-m2.5 |
 | minimax/minimax-m2.7 | minimax/minimax-m3 | minimax/minimax-m3:batch | minimax/minimax-m3.1-flash |
@@ -578,32 +579,32 @@ yarn dll:serve
 | qwen/qwen3-coder | qwen/qwen3-coder-flash | qwen/qwen3-coder-next | qwen/qwen3-next-80b-a3b-instruct |
 | qwen/qwen3-vl-235b-a22b-instruct | qwen/qwen3-vl-30b-a3b-instruct | qwen/qwen3-vl-8b-instruct | qwen/qwen3.5-397b-a17b |
 | qwen/qwen3.5-plus-02-15 | qwen/qwen3.5-plus-20260420 | qwen/qwen3.5-122b-a10b | qwen/qwen3.5-27b |
-| qwen/qwen3.5-35b-a3b | qwen/qwen3.5-9b | qwen/qwen3.5-flash-02-23 | qwen/qwen3.6-27b |
-| qwen/qwen3.6-35b-a3b | qwen/qwen3.6-flash | qwen/qwen3.6-plus | qwen/qwen3.7-flash |
-| qwen/qwen3.7-max | qwen/qwen3.7-plus | qwen/qwen3.7-plus:batch | qwen/qwen3.8-2.4t-a95b |
-| qwen/qwen3.8-27b | qwen/qwen3.8-27b:batch | qwen/qwen3.8-flash | qwen/qwen3.8-max-0902 |
-| qwen/qwen3.8-max-0902:batch | qwen/qwen3.8-max-prime | qwen/qwen3.8-omni-flash | qwen/qwen4-35b-a3b |
-| qwen/qwen4-35b-a3b:tee | qwen/qwen4-max | qwen/qwen-2.5-72b-instruct | qwen/qwen-2.5-coder-32b-instruct |
-| radixark/daisyrose-27b | recursive/flint-v1.1:free | ~recursive/flint-latest:free | reflection/beam-1.0-501b-a23b |
-| rekaai/reka-edge | rekaai/reka-flash-3 | relace/relace-apply-3 | relace/relace-search |
-| ricursiveai/ripple-65b-preview | sakana/fugu-max | sakana/fugu-ultra | sakana/fugu-ultra-v2 |
-| sakana/sakana-namazu | sao10k/l3-lunaris-8b | scaledown/extract | scaledown/summarize |
-| scaledown/toolcall:free | x-ai/grok-4.20 | x-ai/grok-4.20-multi-agent | x-ai/grok-4.3 |
-| x-ai/grok-4.3:batch | x-ai/grok-4.5 | x-ai/grok-4.6 | x-ai/grok-4.6:batch |
-| x-ai/grok-4.7 | x-ai/grok-4.7:batch | stepfun/step-3.7-flash | stepfun/step-5 |
-| tencent/hy-mt2-1.8b | tencent/hy-mt2-30b-a3b | tencent/hy-mt2-7b | tencent/hy3 |
-| tencent/hy4 | tencent/hy4-flash | tencent/hy4-preview | thedrummer/cydonia-24b-v4.1 |
-| thedrummer/skyfall-36b-v2 | thedrummer/unslopnemo-12b | thinkingmachines/inkling | thinkingmachines/inkling-2-mini |
-| thinkingmachines/inkling-2-mini:tee | thinkingmachines/inkling-2-small | thinkingmachines/inkling-small | thinkingmachines/inkling-small:batch |
-| stealth/tinsel-alpha | tngtech/deepseek-r1t2-chimera | typesafe/jev-router | upstage/solar-mini-4-5 |
-| upstage/solar-pro4 | upstage/solar-pro-4-contributor | cognitivecomputations/dolphin-mistral-24b-venice-edition | writer/palmyra-x5 |
-| ~x-ai/grok-latest | xiaomi/mimo-v2.6-flash | xiaomi/mimo-v2.6-flash-mopd | xiaomi/mimo-v2.6-pro |
-| xiaomi/mimo-v2.6-pro-ultraspeed | z-ai/glm-4.5 | z-ai/glm-4.5-air | z-ai/glm-4.5v |
-| z-ai/glm-4.6 | z-ai/glm-4.6v | z-ai/glm-4.7 | z-ai/glm-4.7-flash |
-| z-ai/glm-5 | z-ai/glm-5-turbo | z-ai/glm-5.1 | z-ai/glm-5.1:tee |
-| z-ai/glm-5.2 | z-ai/glm-5.2:tee | z-ai/glm-5.3 | z-ai/glm-5.3:batch |
-| z-ai/glm-5.3-flash | z-ai/glm-5.3-flash:batch | z-ai/glm-5.3-flash:tee | z-ai/glm-5.3-flashx |
-| z-ai/glm-5.3-flashx-legal | z-ai/glm-5.3-prime | z-ai/glm-5.4 | z-ai/glm-5v-turbo |
-| ~z-ai/glm-flash-latest | ~z-ai/glm-flash-latest:tee | ~z-ai/glm-latest |  |
+| qwen/qwen3.5-27b:tee | qwen/qwen3.5-35b-a3b | qwen/qwen3.5-9b | qwen/qwen3.5-flash-02-23 |
+| qwen/qwen3.6-27b | qwen/qwen3.6-27b:tee | qwen/qwen3.6-35b-a3b | qwen/qwen3.6-flash |
+| qwen/qwen3.6-plus | qwen/qwen3.7-flash | qwen/qwen3.7-max | qwen/qwen3.7-plus |
+| qwen/qwen3.7-plus:batch | qwen/qwen3.8-2.4t-a95b | qwen/qwen3.8-27b | qwen/qwen3.8-27b:batch |
+| qwen/qwen3.8-27b:tee | qwen/qwen3.8-flash | qwen/qwen3.8-max-0902 | qwen/qwen3.8-max-0902:batch |
+| qwen/qwen3.8-max-prime | qwen/qwen3.8-omni-flash | qwen/qwen4-35b-a3b | qwen/qwen4-35b-a3b:tee |
+| qwen/qwen4-max | qwen/qwen-2.5-72b-instruct | qwen/qwen-2.5-coder-32b-instruct | radixark/daisyrose-27b |
+| recursive/flint-v1.1:free | ~recursive/flint-latest:free | reflection/beam-1.0-501b-a23b | rekaai/reka-edge |
+| rekaai/reka-flash-3 | relace/relace-apply-3 | relace/relace-search | ricursiveai/ripple-65b-preview |
+| sakana/fugu-max | sakana/fugu-ultra | sakana/fugu-ultra-v2 | sakana/sakana-namazu |
+| sao10k/l3-lunaris-8b | scaledown/extract | scaledown/summarize | scaledown/toolcall:free |
+| x-ai/grok-4.20 | x-ai/grok-4.20-multi-agent | x-ai/grok-4.3 | x-ai/grok-4.3:batch |
+| x-ai/grok-4.5 | x-ai/grok-4.6 | x-ai/grok-4.6:batch | x-ai/grok-4.7 |
+| x-ai/grok-4.7:batch | stepfun/step-3.7-flash | stepfun/step-5 | tencent/hy-mt2-1.8b |
+| tencent/hy-mt2-30b-a3b | tencent/hy-mt2-7b | tencent/hy3 | tencent/hy4 |
+| tencent/hy4-flash | tencent/hy4-preview | thedrummer/cydonia-24b-v4.1 | thedrummer/skyfall-36b-v2 |
+| thedrummer/unslopnemo-12b | thinkingmachines/inkling | thinkingmachines/inkling-2-mini | thinkingmachines/inkling-2-mini:tee |
+| thinkingmachines/inkling-2-small | thinkingmachines/inkling-small | thinkingmachines/inkling-small:batch | tngtech/deepseek-r1t2-chimera |
+| typesafe/jev-router | upstage/solar-mini-4-5 | upstage/solar-pro4 | upstage/solar-pro-4-contributor |
+| cognitivecomputations/dolphin-mistral-24b-venice-edition | writer/palmyra-x5 | ~x-ai/grok-latest | xiaomi/mimo-v2.6-flash |
+| xiaomi/mimo-v2.6-flash-mopd | xiaomi/mimo-v2.6-pro | xiaomi/mimo-v2.6-pro-ultraspeed | z-ai/glm-4.5 |
+| z-ai/glm-4.5-air | z-ai/glm-4.5v | z-ai/glm-4.6 | z-ai/glm-4.6v |
+| z-ai/glm-4.7 | z-ai/glm-4.7-flash | z-ai/glm-5 | z-ai/glm-5-turbo |
+| z-ai/glm-5.1 | z-ai/glm-5.1:tee | z-ai/glm-5.2 | z-ai/glm-5.3 |
+| z-ai/glm-5.3:batch | z-ai/glm-5.3-flash | z-ai/glm-5.3-flash:batch | z-ai/glm-5.3-flash:tee |
+| z-ai/glm-5.3-flashx | z-ai/glm-5.3-flashx-legal | z-ai/glm-5.3-prime | z-ai/glm-5.4 |
+| z-ai/glm-5v-turbo | ~z-ai/glm-flash-latest | ~z-ai/glm-flash-latest:tee | ~z-ai/glm-latest |
 
 <!-- END_MODEL_TABLE -->

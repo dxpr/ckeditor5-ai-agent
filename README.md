@@ -20,7 +20,7 @@ note: This project is not part of CKEditor premium, it is a free plugin created 
 
 🌐 `AI Agent` uses **retrieval-augmented generation (RAG)** and in-context learning to seamlessly integrate external web content into prompts.
 
-🤖 Natively supports <!-- BEGIN_MODEL_COUNT -->608<!-- END_MODEL_COUNT --> models, with additional support for any self-hosted model via Ollama.
+🤖 Natively supports <!-- BEGIN_MODEL_COUNT -->599<!-- END_MODEL_COUNT --> models, with additional support for any self-hosted model via Ollama.
 
 ![image](https://github.com/dxpr/ckeditor5-ai-agent/blob/1.x/sample/images/toolbar-switching.gif)
 Video of AI Agent returning optimal HTML structure based on what is available in the toolbar, when a user prompt is "incorrect". After switching the editor configuration from "Full HTML" to "Basic HTML," an unordered list is generated instead of a table, using bold and normal-weight text to simulate some table-like structure.
@@ -421,15 +421,15 @@ yarn dll:serve
 
 | | | | |
 |---|---|---|---|
-| gemini-pro-latest | gemini-omni-flash-preview | gemini-omni-1.2-flash | gemini-omni-1.1-flash |
-| gemini-flash-lite-latest | gemini-flash-latest | gemini-4-neon | gemini-4-hydrogen |
-| lyria-3.5 | lyria-3-pro-preview | lyria-3-clip-preview | gemma-4-31b-it |
-| gemma-4-26b-a4b-it | gemini-robotics-er-2-preview | gemini-4-carbon | gemini-4-argon |
-| gemini-3.8-flash | gemini-3.7-flash | gemini-3.6-flash | gemini-3.5-transcribe |
-| gemini-3.5-flash-lite | gemini-3.5-flash | gemini-3.1-pro-preview-customtools | gemini-3.1-pro-preview |
-| gemini-3.1-flash-tts-preview | gemini-3.1-flash-lite-preview | gemini-3.1-flash-lite | gemini-3-flash-preview |
-| gemini-2.5-pro | gemini-2.5-flash-lite | gemini-2.5-flash | deep-research-preview-04-2026 |
-| deep-research-max-preview-04-2026 | antigravity-preview-latest | antigravity-preview-09-2026 |  |
+| gemini-pro-latest | gemini-4-neon | lyria-3.5 | lyria-3-pro-preview |
+| lyria-3-clip-preview | gemma-4-31b-it | gemma-4-26b-a4b-it | gemini-transcribe-1 |
+| gemini-robotics-er-2-preview | gemini-omni-flash-preview | gemini-omni-1.2-flash | gemini-omni-1.1-flash |
+| gemini-flash-lite-latest | gemini-flash-latest | gemini-4-hydrogen | gemini-4-carbon |
+| gemini-4-argon | gemini-3.8-flash | gemini-3.7-flash | gemini-3.6-flash |
+| gemini-3.5-transcribe | gemini-3.5-flash-lite | gemini-3.5-flash | gemini-3.1-pro-preview-customtools |
+| gemini-3.1-pro-preview | gemini-3.1-flash-tts-preview | gemini-3.1-flash-lite-preview | gemini-3.1-flash-lite |
+| gemini-3-flash-preview | gemini-2.5-pro | gemini-2.5-flash-lite | gemini-2.5-flash |
+| deep-research-preview-04-2026 | deep-research-max-preview-04-2026 | antigravity-preview-latest | antigravity-preview-09-2026 |
 
 #### OpenAI
 
@@ -550,61 +550,58 @@ yarn dll:serve
 | openai/gpt-4.1-mini | openai/gpt-4.1-mini:batch | openai/gpt-4.1-nano | openai/gpt-4o |
 | openai/gpt-4o-2024-05-13 | openai/gpt-4o-2024-08-06 | openai/gpt-4o-2024-11-20 | openai/gpt-4o:batch |
 | openai/gpt-4o-mini | openai/gpt-4o-mini-2024-07-18 | openai/gpt-4o-mini:batch | openai/gpt-5 |
-| openai/gpt-5:batch | openai/gpt-5-image | openai/gpt-5-mini | openai/gpt-5-mini:batch |
-| openai/gpt-5-nano | openai/gpt-5-nano:batch | openai/gpt-5-pro | openai/gpt-5-pro:batch |
-| openai/gpt-5.1 | openai/gpt-5.1:batch | openai/gpt-5.1-codex | openai/gpt-5.1-codex-max |
-| openai/gpt-5.1-codex-mini | openai/gpt-5.2 | openai/gpt-5.2:batch | openai/gpt-5.2-chat |
-| openai/gpt-5.2-pro | openai/gpt-5.2-pro:batch | openai/gpt-5.2-codex | openai/gpt-5.3-codex |
-| openai/gpt-5.4 | openai/gpt-5.4:batch | openai/gpt-5.4-image-2 | openai/gpt-5.4-mini |
-| openai/gpt-5.4-mini:batch | openai/gpt-5.4-nano | openai/gpt-5.4-nano:batch | openai/gpt-5.4-pro |
-| openai/gpt-5.4-pro:batch | openai/gpt-5.5 | openai/gpt-5.5:batch | openai/gpt-5.5-pro |
-| openai/gpt-5.5-pro:batch | openai/gpt-5.6-cyber | openai/gpt-5.6-luna | openai/gpt-5.6-luna:batch |
-| openai/gpt-5.6-luna-pro | openai/gpt-5.6-luna-pro:batch | openai/gpt-5.6-sol | openai/gpt-5.6-sol:batch |
-| openai/gpt-5.6-sol-pro | openai/gpt-5.6-sol-pro:batch | openai/gpt-5.6-terra | openai/gpt-5.6-terra:batch |
-| openai/gpt-5.6-terra-pro | openai/gpt-5.6-terra-pro:batch | openai/gpt-6-astra | openai/gpt-6-astra:batch |
-| openai/gpt-6-astra-pro | openai/gpt-6-astra-pro:batch | openai/gpt-6-luna | openai/gpt-6-luna:batch |
-| openai/gpt-6-luna-pro | openai/gpt-6-luna-pro:batch | openai/gpt-6-sol | openai/gpt-6-sol:batch |
-| openai/gpt-6-sol-pro | openai/gpt-6-sol-pro:batch | openai/gpt-6.1-sol | openai/gpt-6.1-sol:batch |
-| openai/gpt-6.1-sol-pro | openai/gpt-6.1-sol-pro:batch | openai/gpt-6.1-terra | openai/gpt-6.1-terra:batch |
-| openai/gpt-6.1-terra-pro | openai/gpt-6.1-terra-pro:batch | openai/gpt-6.2-astra | openai/gpt-6.2-astra:batch |
-| openai/gpt-6.2-astra-pro | openai/gpt-6.2-astra-pro:batch | openai/gpt-6.2-sol | openai/gpt-6.2-sol:batch |
-| openai/gpt-6.2-sol-pro | openai/gpt-6.2-sol-pro:batch | openai/gpt-oss-120b | openai/gpt-oss-120b:batch |
-| openai/gpt-oss-20b | openai/gpt-oss-20b:batch | openai/gpt-oss-safeguard-20b | openai/o3 |
-| openai/o3:batch | openai/o3-pro | openrouter/fusion | openrouter/pareto-code |
-| ~unbiased/pareto-latest | particle-ai/particle-1 | perceptron/perceptron-mk1 | perceptron/perceptron-mk1.5 |
-| perplexity/sonar | perplexity/sonar-deep-research | perplexity/sonar-pro | perplexity/sonar-pro-search |
-| perplexity/sonar-reasoning-pro | prism-ml/ternary-bonsai-2-27b | prism-ml/ternary-bonsai-2-9b | qwen/qwen-plus |
-| qwen/qwen2.5-vl-72b-instruct | qwen/qwen3-14b | qwen/qwen3-235b-a22b-2507 | qwen/qwen3-30b-a3b |
-| qwen/qwen3-30b-a3b-instruct-2507 | qwen/qwen3-32b | qwen/qwen3-coder-30b-a3b-instruct | qwen/qwen3-coder |
-| qwen/qwen3-coder-flash | qwen/qwen3-coder-next | qwen/qwen3-next-80b-a3b-instruct | qwen/qwen3-vl-235b-a22b-instruct |
-| qwen/qwen3-vl-30b-a3b-instruct | qwen/qwen3-vl-8b-instruct | qwen/qwen3.5-397b-a17b | qwen/qwen3.5-plus-02-15 |
-| qwen/qwen3.5-plus-20260420 | qwen/qwen3.5-122b-a10b | qwen/qwen3.5-27b | qwen/qwen3.5-27b:tee |
-| qwen/qwen3.5-35b-a3b | qwen/qwen3.5-9b | qwen/qwen3.5-flash-02-23 | qwen/qwen3.6-27b |
-| qwen/qwen3.6-27b:tee | qwen/qwen3.6-35b-a3b | qwen/qwen3.6-flash | qwen/qwen3.6-plus |
-| qwen/qwen3.7-flash | qwen/qwen3.7-max | qwen/qwen3.7-plus | qwen/qwen3.7-plus:batch |
-| qwen/qwen3.8-2.4t-a95b | qwen/qwen3.8-27b | qwen/qwen3.8-27b:batch | qwen/qwen3.8-27b:tee |
-| qwen/qwen3.8-flash | qwen/qwen3.8-max-0902 | qwen/qwen3.8-max-0902:batch | qwen/qwen3.8-max-prime |
-| qwen/qwen3.8-omni-flash | qwen/qwen4-35b-a3b | qwen/qwen4-35b-a3b:tee | qwen/qwen4-max |
-| qwen/qwen-2.5-72b-instruct | qwen/qwen-2.5-coder-32b-instruct | radixark/daisyrose-27b | recursive/flint-v1.1:free |
-| ~recursive/flint-latest:free | reflection/beam-1.0-501b-a23b | rekaai/reka-edge | rekaai/reka-flash-3 |
-| relace/relace-apply-3 | relace/relace-search | ricursiveai/ripple-65b-preview | sakana/fugu-max |
-| sakana/fugu-ultra | sakana/fugu-ultra-v2 | sakana/sakana-namazu | sao10k/l3-lunaris-8b |
-| scaledown/extract | scaledown/summarize | scaledown/toolcall:free | x-ai/grok-4.20 |
-| x-ai/grok-4.20-multi-agent | x-ai/grok-4.3 | x-ai/grok-4.3:batch | x-ai/grok-4.5 |
-| x-ai/grok-4.6 | x-ai/grok-4.6:batch | x-ai/grok-4.7 | x-ai/grok-4.7:batch |
-| stepfun/step-3.7-flash | stepfun/step-5 | tencent/hy-mt2-1.8b | tencent/hy-mt2-30b-a3b |
-| tencent/hy-mt2-7b | tencent/hy3 | tencent/hy4 | tencent/hy4-flash |
-| thedrummer/cydonia-24b-v4.1 | thedrummer/skyfall-36b-v2 | thedrummer/unslopnemo-12b | thinkingmachines/inkling |
-| thinkingmachines/inkling-2-mini | thinkingmachines/inkling-2-mini:tee | thinkingmachines/inkling-2-small | thinkingmachines/inkling-small |
-| thinkingmachines/inkling-small:batch | tngtech/deepseek-r1t2-chimera | typesafe/jev-router | upstage/solar-mini-4-5 |
-| upstage/solar-pro4 | upstage/solar-pro-4-contributor | cognitivecomputations/dolphin-mistral-24b-venice-edition | writer/palmyra-x5 |
-| ~x-ai/grok-latest | xiaomi/mimo-v2.6-flash | xiaomi/mimo-v2.6-flash-mopd | xiaomi/mimo-v2.6-pro |
-| xiaomi/mimo-v2.6-pro-ultraspeed | z-ai/glm-4.5 | z-ai/glm-4.5-air | z-ai/glm-4.5v |
-| z-ai/glm-4.6 | z-ai/glm-4.6v | z-ai/glm-4.7 | z-ai/glm-4.7-flash |
-| z-ai/glm-5 | z-ai/glm-5-turbo | z-ai/glm-5.1 | z-ai/glm-5.1:tee |
-| z-ai/glm-5.2 | z-ai/glm-5.3 | z-ai/glm-5.3:batch | z-ai/glm-5.3-flash |
-| z-ai/glm-5.3-flash:batch | z-ai/glm-5.3-flash:tee | z-ai/glm-5.3-flashx | z-ai/glm-5.3-flashx-legal |
-| z-ai/glm-5.3-prime | z-ai/glm-5.4 | z-ai/glm-5v-turbo | ~z-ai/glm-flash-latest |
-| ~z-ai/glm-flash-latest:tee | ~z-ai/glm-latest |  |  |
+| openai/gpt-5-mini | openai/gpt-5-nano | openai/gpt-5.1 | openai/gpt-5.1:batch |
+| openai/gpt-5.1-codex | openai/gpt-5.1-codex-max | openai/gpt-5.1-codex-mini | openai/gpt-5.2 |
+| openai/gpt-5.2:batch | openai/gpt-5.2-chat | openai/gpt-5.2-pro | openai/gpt-5.2-pro:batch |
+| openai/gpt-5.2-codex | openai/gpt-5.3-codex | openai/gpt-5.4 | openai/gpt-5.4:batch |
+| openai/gpt-5.4-image-2 | openai/gpt-5.4-mini | openai/gpt-5.4-mini:batch | openai/gpt-5.4-nano |
+| openai/gpt-5.4-nano:batch | openai/gpt-5.4-pro | openai/gpt-5.4-pro:batch | openai/gpt-5.5 |
+| openai/gpt-5.5:batch | openai/gpt-5.5-pro | openai/gpt-5.5-pro:batch | openai/gpt-5.6-cyber |
+| openai/gpt-5.6-luna | openai/gpt-5.6-luna:batch | openai/gpt-5.6-luna-pro | openai/gpt-5.6-luna-pro:batch |
+| openai/gpt-5.6-sol | openai/gpt-5.6-sol:batch | openai/gpt-5.6-sol-pro | openai/gpt-5.6-sol-pro:batch |
+| openai/gpt-5.6-terra | openai/gpt-5.6-terra:batch | openai/gpt-5.6-terra-pro | openai/gpt-5.6-terra-pro:batch |
+| openai/gpt-6-astra | openai/gpt-6-astra:batch | openai/gpt-6-astra-pro | openai/gpt-6-astra-pro:batch |
+| openai/gpt-6-luna | openai/gpt-6-luna:batch | openai/gpt-6-luna-pro | openai/gpt-6-luna-pro:batch |
+| openai/gpt-6-sol | openai/gpt-6-sol:batch | openai/gpt-6-sol-pro | openai/gpt-6-sol-pro:batch |
+| openai/gpt-6.1-sol | openai/gpt-6.1-sol:batch | openai/gpt-6.1-sol-pro | openai/gpt-6.1-sol-pro:batch |
+| openai/gpt-6.1-terra | openai/gpt-6.1-terra:batch | openai/gpt-6.1-terra-pro | openai/gpt-6.1-terra-pro:batch |
+| openai/gpt-6.2-astra | openai/gpt-6.2-astra:batch | openai/gpt-6.2-astra-pro | openai/gpt-6.2-astra-pro:batch |
+| openai/gpt-6.2-sol | openai/gpt-6.2-sol:batch | openai/gpt-6.2-sol-pro | openai/gpt-6.2-sol-pro:batch |
+| openai/gpt-oss-120b | openai/gpt-oss-120b:batch | openai/gpt-oss-20b | openai/gpt-oss-20b:batch |
+| openai/gpt-oss-safeguard-20b | openrouter/fusion | openrouter/pareto-code | ~unbiased/pareto-latest |
+| particle-ai/particle-1 | perceptron/perceptron-mk1 | perceptron/perceptron-mk1.5 | perplexity/sonar |
+| perplexity/sonar-deep-research | perplexity/sonar-pro | perplexity/sonar-pro-search | perplexity/sonar-reasoning-pro |
+| prism-ml/ternary-bonsai-2-27b | prism-ml/ternary-bonsai-2-9b | qwen/qwen-plus | qwen/qwen2.5-vl-72b-instruct |
+| qwen/qwen3-14b | qwen/qwen3-235b-a22b-2507 | qwen/qwen3-30b-a3b | qwen/qwen3-30b-a3b-instruct-2507 |
+| qwen/qwen3-32b | qwen/qwen3-coder-30b-a3b-instruct | qwen/qwen3-coder | qwen/qwen3-coder-flash |
+| qwen/qwen3-coder-next | qwen/qwen3-next-80b-a3b-instruct | qwen/qwen3-vl-235b-a22b-instruct | qwen/qwen3-vl-30b-a3b-instruct |
+| qwen/qwen3-vl-8b-instruct | qwen/qwen3.5-397b-a17b | qwen/qwen3.5-plus-02-15 | qwen/qwen3.5-plus-20260420 |
+| qwen/qwen3.5-122b-a10b | qwen/qwen3.5-27b | qwen/qwen3.5-27b:tee | qwen/qwen3.5-35b-a3b |
+| qwen/qwen3.5-9b | qwen/qwen3.5-flash-02-23 | qwen/qwen3.6-27b | qwen/qwen3.6-27b:tee |
+| qwen/qwen3.6-35b-a3b | qwen/qwen3.6-flash | qwen/qwen3.6-plus | qwen/qwen3.7-flash |
+| qwen/qwen3.7-max | qwen/qwen3.7-plus | qwen/qwen3.7-plus:batch | qwen/qwen3.8-2.4t-a95b |
+| qwen/qwen3.8-27b | qwen/qwen3.8-27b:batch | qwen/qwen3.8-27b:tee | qwen/qwen3.8-flash |
+| qwen/qwen3.8-max-0902 | qwen/qwen3.8-max-0902:batch | qwen/qwen3.8-max-prime | qwen/qwen3.8-omni-flash |
+| qwen/qwen4-35b-a3b | qwen/qwen4-35b-a3b:tee | qwen/qwen4-max | qwen/qwen-2.5-72b-instruct |
+| qwen/qwen-2.5-coder-32b-instruct | radixark/daisyrose-27b | recursive/flint-v1.1:free | ~recursive/flint-latest:free |
+| reflection/beam-1.0-501b-a23b | rekaai/reka-edge | rekaai/reka-flash-3 | relace/relace-apply-3 |
+| relace/relace-search | ricursiveai/ripple-65b-preview | sakana/fugu-max | sakana/fugu-ultra |
+| sakana/fugu-ultra-v2 | sakana/sakana-namazu | sao10k/l3-lunaris-8b | scaledown/extract |
+| scaledown/summarize | scaledown/toolcall:free | x-ai/grok-4.20 | x-ai/grok-4.20-multi-agent |
+| x-ai/grok-4.3 | x-ai/grok-4.3:batch | x-ai/grok-4.5 | x-ai/grok-4.6 |
+| x-ai/grok-4.6:batch | x-ai/grok-4.7 | x-ai/grok-4.7:batch | stepfun/step-3.7-flash |
+| stepfun/step-5 | tencent/hy-mt2-1.8b | tencent/hy-mt2-30b-a3b | tencent/hy-mt2-7b |
+| tencent/hy4 | tencent/hy4-flash | thedrummer/cydonia-24b-v4.1 | thedrummer/skyfall-36b-v2 |
+| thedrummer/unslopnemo-12b | thinkingmachines/inkling | thinkingmachines/inkling-2-mini | thinkingmachines/inkling-2-mini:tee |
+| thinkingmachines/inkling-2-small | thinkingmachines/inkling-small | thinkingmachines/inkling-small:batch | tngtech/deepseek-r1t2-chimera |
+| typesafe/jev-router | upstage/solar-mini-4-5 | upstage/solar-pro4 | upstage/solar-pro-4-contributor |
+| cognitivecomputations/dolphin-mistral-24b-venice-edition | writer/palmyra-x5 | ~x-ai/grok-latest | xiaomi/mimo-v2.6-flash |
+| xiaomi/mimo-v2.6-flash-mopd | xiaomi/mimo-v2.6-pro | xiaomi/mimo-v2.6-pro-ultraspeed | z-ai/glm-4.5 |
+| z-ai/glm-4.5-air | z-ai/glm-4.5v | z-ai/glm-4.6 | z-ai/glm-4.6v |
+| z-ai/glm-4.7 | z-ai/glm-4.7-flash | z-ai/glm-5 | z-ai/glm-5-turbo |
+| z-ai/glm-5.1 | z-ai/glm-5.1:tee | z-ai/glm-5.2 | z-ai/glm-5.3 |
+| z-ai/glm-5.3:batch | z-ai/glm-5.3-flash | z-ai/glm-5.3-flash:batch | z-ai/glm-5.3-flash:tee |
+| z-ai/glm-5.3-flashx | z-ai/glm-5.3-flashx-legal | z-ai/glm-5.3-prime | z-ai/glm-5.4 |
+| z-ai/glm-5v-turbo | ~z-ai/glm-flash-latest | ~z-ai/glm-flash-latest:tee | ~z-ai/glm-latest |
 
 <!-- END_MODEL_TABLE -->

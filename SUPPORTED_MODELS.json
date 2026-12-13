@@ -128,8 +128,7 @@
     "canopylabs/orpheus-v1-english",
     "canopylabs/orpheus-arabic-saudi",
     "openai/gpt-oss-120b",
-    "openai/gpt-oss-20b",
-    "allam-2-7b"
+    "openai/gpt-oss-20b"
   ],
   "xai": [
     "grok-4.7",

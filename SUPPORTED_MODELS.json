@@ -128,7 +128,8 @@
     "canopylabs/orpheus-v1-english",
     "canopylabs/orpheus-arabic-saudi",
     "openai/gpt-oss-120b",
-    "openai/gpt-oss-20b"
+    "openai/gpt-oss-20b",
+    "allam-2-7b"
   ],
   "xai": [
     "grok-4.7",
@@ -595,6 +596,7 @@
     "z-ai/glm-5.2",
     "z-ai/glm-5.3",
     "z-ai/glm-5.3:batch",
+    "z-ai/glm-5.3:free",
     "z-ai/glm-5.3-flash",
     "z-ai/glm-5.3-flash:batch",
     "z-ai/glm-5.3-flash:tee",
@@ -605,6 +607,7 @@
     "z-ai/glm-5v-turbo",
     "~z-ai/glm-flash-latest",
     "~z-ai/glm-flash-latest:tee",
-    "~z-ai/glm-latest"
+    "~z-ai/glm-latest",
+    "~z-ai/glm-latest:free"
   ]
 }

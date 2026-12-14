@@ -20,7 +20,7 @@ note: This project is not part of CKEditor premium, it is a free plugin created 
 
 🌐 `AI Agent` uses **retrieval-augmented generation (RAG)** and in-context learning to seamlessly integrate external web content into prompts.
 
-🤖 Natively supports <!-- BEGIN_MODEL_COUNT -->592<!-- END_MODEL_COUNT --> models, with additional support for any self-hosted model via Ollama.
+🤖 Natively supports <!-- BEGIN_MODEL_COUNT -->595<!-- END_MODEL_COUNT --> models, with additional support for any self-hosted model via Ollama.
 
 ![image](https://github.com/dxpr/ckeditor5-ai-agent/blob/1.x/sample/images/toolbar-switching.gif)
 Video of AI Agent returning optimal HTML structure based on what is available in the toolbar, when a user prompt is "incorrect". After switching the editor configuration from "Full HTML" to "Basic HTML," an unordered list is generated instead of a table, using bold and normal-weight text to simulate some table-like structure.
@@ -472,7 +472,7 @@ yarn dll:serve
 | | | | |
 |---|---|---|---|
 | qwen/qwen3.8-27b | canopylabs/orpheus-v1-english | canopylabs/orpheus-arabic-saudi | openai/gpt-oss-120b |
-| openai/gpt-oss-20b |  |  |  |
+| openai/gpt-oss-20b | allam-2-7b |  |  |
 
 #### xAI
 
@@ -598,9 +598,9 @@ yarn dll:serve
 | xiaomi/mimo-v2.6-pro-ultraspeed | z-ai/glm-4.5 | z-ai/glm-4.5-air | z-ai/glm-4.5v |
 | z-ai/glm-4.6 | z-ai/glm-4.6v | z-ai/glm-4.7 | z-ai/glm-4.7-flash |
 | z-ai/glm-5 | z-ai/glm-5-turbo | z-ai/glm-5.1 | z-ai/glm-5.1:tee |
-| z-ai/glm-5.2 | z-ai/glm-5.3 | z-ai/glm-5.3:batch | z-ai/glm-5.3-flash |
-| z-ai/glm-5.3-flash:batch | z-ai/glm-5.3-flash:tee | z-ai/glm-5.3-flashx | z-ai/glm-5.3-flashx-legal |
-| z-ai/glm-5.3-prime | z-ai/glm-5.4 | z-ai/glm-5v-turbo | ~z-ai/glm-flash-latest |
-| ~z-ai/glm-flash-latest:tee | ~z-ai/glm-latest |  |  |
+| z-ai/glm-5.2 | z-ai/glm-5.3 | z-ai/glm-5.3:batch | z-ai/glm-5.3:free |
+| z-ai/glm-5.3-flash | z-ai/glm-5.3-flash:batch | z-ai/glm-5.3-flash:tee | z-ai/glm-5.3-flashx |
+| z-ai/glm-5.3-flashx-legal | z-ai/glm-5.3-prime | z-ai/glm-5.4 | z-ai/glm-5v-turbo |
+| ~z-ai/glm-flash-latest | ~z-ai/glm-flash-latest:tee | ~z-ai/glm-latest | ~z-ai/glm-latest:free |
 
 <!-- END_MODEL_TABLE -->

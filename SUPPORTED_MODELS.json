@@ -97,6 +97,8 @@
     "gpt-4o"
   ],
   "anthropic": [
+    "claude-sonnet-5-6",
+    "claude-opus-5-6",
     "claude-fable-5-2",
     "claude-haiku-5-5",
     "claude-sonnet-5-5",
@@ -189,6 +191,7 @@
     "anthropic/claude-opus-5:batch",
     "anthropic/claude-opus-5.5",
     "anthropic/claude-opus-5.5:batch",
+    "anthropic/claude-opus-5.6",
     "~anthropic/claude-opus-latest",
     "anthropic/claude-sonnet-4.5",
     "anthropic/claude-sonnet-4.6",
@@ -197,6 +200,7 @@
     "anthropic/claude-sonnet-5:batch",
     "anthropic/claude-sonnet-5.5",
     "anthropic/claude-sonnet-5.5:batch",
+    "anthropic/claude-sonnet-5.6",
     "~anthropic/claude-sonnet-latest",
     "openrouter/auto-code",
     "openrouter/auto",
@@ -367,9 +371,11 @@
     "moonshotai/kimi-k3:tee",
     "moonshotai/kimi-k3.1-pro",
     "moonshotai/kimi-k3.1-pro:batch",
+    "moonshotai/kimi-k3.1-pro:tee",
     "~moonshotai/kimi-latest",
     "~moonshotai/kimi-latest:tee",
     "~moonshotai/kimi-pro-latest",
+    "~moonshotai/kimi-pro-latest:tee",
     "morph/morph-v3-fast",
     "morph/morph-v3-large",
     "morph/morph-v3-large:batch",
@@ -473,6 +479,7 @@
     "openai/gpt-6.2-astra:batch",
     "openai/gpt-6.2-astra-pro",
     "openai/gpt-6.2-astra-pro:batch",
+    "openai/gpt-6.2-cyber",
     "openai/gpt-6.2-sol",
     "openai/gpt-6.2-sol:batch",
     "openai/gpt-6.2-sol-pro",
@@ -576,6 +583,7 @@
     "x-ai/grok-4.7:batch",
     "stepfun/step-3.7-flash",
     "stepfun/step-5",
+    "subquadratic/subq-savant-1.5",
     "tencent/hy-mt2-1.8b",
     "tencent/hy-mt2-30b-a3b",
     "tencent/hy-mt2-7b",
@@ -615,6 +623,7 @@
     "z-ai/glm-5.3",
     "z-ai/glm-5.3:batch",
     "z-ai/glm-5.3:free",
+    "z-ai/glm-5.3:tee",
     "z-ai/glm-5.3-flash",
     "z-ai/glm-5.3-flash:batch",
     "z-ai/glm-5.3-flash:tee",
@@ -626,6 +635,7 @@
     "~z-ai/glm-flash-latest",
     "~z-ai/glm-flash-latest:tee",
     "~z-ai/glm-latest",
-    "~z-ai/glm-latest:free"
+    "~z-ai/glm-latest:free",
+    "~z-ai/glm-latest:tee"
   ]
 }

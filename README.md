@@ -20,7 +20,7 @@ note: This project is not part of CKEditor premium, it is a free plugin created 
 
 🌐 `AI Agent` uses **retrieval-augmented generation (RAG)** and in-context learning to seamlessly integrate external web content into prompts.
 
-🤖 Natively supports <!-- BEGIN_MODEL_COUNT -->613<!-- END_MODEL_COUNT --> models, with additional support for any self-hosted model via Ollama.
+🤖 Natively supports <!-- BEGIN_MODEL_COUNT -->623<!-- END_MODEL_COUNT --> models, with additional support for any self-hosted model via Ollama.
 
 ![image](https://github.com/dxpr/ckeditor5-ai-agent/blob/1.x/sample/images/toolbar-switching.gif)
 Video of AI Agent returning optimal HTML structure based on what is available in the toolbar, when a user prompt is "incorrect". After switching the editor configuration from "Full HTML" to "Basic HTML," an unordered list is generated instead of a table, using bold and normal-weight text to simulate some table-like structure.
@@ -454,10 +454,10 @@ yarn dll:serve
 
 | | | | |
 |---|---|---|---|
-| claude-fable-5-2 | claude-haiku-5-5 | claude-sonnet-5-5 | claude-opus-5-5 |
-| claude-fable-5-1 | claude-opus-5 | claude-sonnet-5 | claude-fable-5 |
-| claude-opus-4-8 | claude-opus-4-7 | claude-sonnet-4-6 | claude-opus-4-6 |
-| claude-opus-4-5-20251101 | claude-haiku-4-5-20251001 |  |  |
+| claude-sonnet-5-6 | claude-opus-5-6 | claude-fable-5-2 | claude-haiku-5-5 |
+| claude-sonnet-5-5 | claude-opus-5-5 | claude-fable-5-1 | claude-opus-5 |
+| claude-sonnet-5 | claude-fable-5 | claude-opus-4-8 | claude-opus-4-7 |
+| claude-sonnet-4-6 | claude-opus-4-6 | claude-opus-4-5-20251101 | claude-haiku-4-5-20251001 |
 
 #### Mistral AI
 
@@ -496,52 +496,53 @@ yarn dll:serve
 | anthropic/claude-opus-4.1 | anthropic/claude-opus-4.1:batch | anthropic/claude-opus-4.5 | anthropic/claude-opus-4.5:batch |
 | anthropic/claude-opus-4.6 | anthropic/claude-opus-4.6:batch | anthropic/claude-opus-4.7 | anthropic/claude-opus-4.7:batch |
 | anthropic/claude-opus-4.8 | anthropic/claude-opus-4.8:batch | anthropic/claude-opus-5 | anthropic/claude-opus-5:batch |
-| anthropic/claude-opus-5.5 | anthropic/claude-opus-5.5:batch | ~anthropic/claude-opus-latest | anthropic/claude-sonnet-4.5 |
-| anthropic/claude-sonnet-4.6 | anthropic/claude-sonnet-4.6:batch | anthropic/claude-sonnet-5 | anthropic/claude-sonnet-5:batch |
-| anthropic/claude-sonnet-5.5 | anthropic/claude-sonnet-5.5:batch | ~anthropic/claude-sonnet-latest | openrouter/auto-code |
-| openrouter/auto | openrouter/auto-beta | baidu/ernie-5.5-flash-preview | baidu/ernie-light-dt-1.0-intl |
-| openrouter/bodybuilder | bytedance-seed/seed-2-1-turbo | bytedance-seed/seed-2.0-lite | bytedance-seed/seed-2.0-mini |
-| bytedance/ui-tars-1.5-7b | cohere/command-a | cohere/command-a-plus | cohere/command-r-08-2024 |
-| cohere/command-r-plus-08-2024 | cohere/command-r7b-12-2024 | ~deepseek/deepseek-flash-latest | ~deepseek/deepseek-flash-latest:tee |
-| ~deepseek/deepseek-pro-latest | deepseek/deepseek-chat | deepseek/deepseek-chat-v3-0324 | deepseek/deepseek-chat-v3.1 |
-| deepseek/deepseek-v3.1-terminus | deepseek/deepseek-v3.2 | deepseek/deepseek-v3.2-exp | deepseek/deepseek-v4-flash |
-| deepseek/deepseek-v4-flash-0731 | deepseek/deepseek-v4-flash-0731:batch | ~deepseek/deepseek-v4-flash-latest | deepseek/deepseek-v4-flash-vision-exp |
-| deepseek/deepseek-v4-pro | deepseek/deepseek-v4-pro-0813 | deepseek/deepseek-v4.1-flash | deepseek/deepseek-v4.1-flash:batch |
-| deepseek/deepseek-v4.1-flash-1017 | deepseek/deepseek-v4.1-flash-1017:batch | deepseek/deepseek-v4.1-flash-1017:tee | deepseek/deepseek-v4.1-flash-1214 |
-| deepseek/deepseek-v4.1-flash-1214:batch | deepseek/deepseek-v4.1-flash-1214:tee | deepseek/deepseek-r1-0528 | elorian/glimpse |
-| fireworks/ember-1 | openrouter/free | google/gemini-2.5-flash-lite | google/gemini-2.5-pro-preview |
-| google/gemini-3-flash-preview | google/gemini-3-flash-preview:batch | google/gemini-3.1-flash-lite | google/gemini-3.1-flash-lite:batch |
-| google/gemini-3.1-flash-lite-preview | google/gemini-3.1-pro-preview | google/gemini-3.1-pro-preview:batch | google/gemini-3.1-pro-preview-customtools |
-| google/gemini-3.5-flash | google/gemini-3.5-flash:batch | google/gemini-3.5-flash-lite | google/gemini-3.5-flash-lite:batch |
-| google/gemini-3.6-flash | google/gemini-3.6-flash:batch | google/gemini-3.7-flash | google/gemini-3.7-flash:batch |
-| google/gemini-3.8-flash | google/gemini-3.8-flash:batch | google/gemini-4-argon | google/gemini-4-argon:batch |
-| google/gemini-4-carbon | google/gemini-4-carbon:batch | google/gemini-4-hydrogen | google/gemini-4-hydrogen:batch |
-| google/gemini-4-neon | google/gemini-4-neon:batch | ~google/gemini-carbon-latest | ~google/gemini-flash-latest |
-| google/gemini-helium | google/gemini-helium:batch | ~google/gemini-helium-latest | ~google/gemini-neon-latest |
-| google/gemini-omni-1.1-flash | google/gemini-omni-1.2-flash | ~google/gemini-pro-latest | google/gemma-2-27b-it |
-| google/gemma-3-12b-it | google/gemma-3-27b-it | google/gemma-3-4b-it | google/gemma-4-26b-a4b-it |
-| google/gemma-4-26b-a4b-it:free | google/gemma-4-26b-a4b-it:tee | google/gemma-4-31b-it | google/gemma-4-31b-it:free |
-| google/gemma-4-31b-it:tee | google/lyria-3-clip-preview | google/lyria-3-pro-preview | google/lyria-4 |
-| google/gemini-2.5-flash-image | google/gemini-3.1-flash-image-preview | google/gemini-3.1-flash-image | google/gemini-3.1-flash-lite-image |
-| google/gemini-3.1-flash-lite-image:batch | google/gemini-nano-banana-2.1 | google/gemini-nano-banana-2.1:batch | google/gemini-nano-banana-3 |
-| google/gemini-3-pro-image-preview | google/gemini-3-pro-image | ibm-granite/granite-4.2-8b | inclusionai/ling-3.0-flash |
-| inclusionai/ling-3.1-flash | inclusionai/ling-3.2-air | inclusionai/ling-3.2-flash | inclusionai/lingsante-3.1-air-vl |
-| inference-net/schematron-v2-small | inference-net/schematron-v2-turbo | kt/midm-k-3.0-pro | liquid/lfm-2.5-24b-a2b |
-| liquid/lfm-3-1.7b | liquid/lfm-3-1.7b:free | juice/juice-1 | meta-llama/llama-3.1-70b-instruct |
-| meta-llama/llama-3.1-8b-instruct | meta-llama/llama-3.2-3b-instruct | meta-llama/llama-3.3-70b-instruct | meta-llama/llama-4-maverick |
-| meta-llama/llama-4-scout | meta-llama/llama-guard-4-12b | meta/muse-ember | meta/muse-ember-1.1 |
-| meta/muse-glimmer-1.5 | meta/muse-glimmer-30b | meta/muse-glimmer-30b:batch | meta/muse-spark-1.1 |
-| meta/muse-spark-1.2 | meta/muse-spark-1.3 | meta/muse-spark-open | meta/muse-wonder |
-| microsoft/phi-4 | minimax/minimax-m2.5 | minimax/minimax-m2.7 | minimax/minimax-m3 |
-| minimax/minimax-m3:batch | minimax/minimax-m3.1-flash | minimax/minimax-m4 | mistralai/codestral-2508 |
-| mistralai/codestral-2508:batch | mistralai/ministral-14b-2512 | mistralai/ministral-3b-2512 | mistralai/ministral-8b-2512 |
-| mistralai/ministral-8b-2512:batch | mistralai/mistral-5-flash | mistralai/mistral-5-nano | mistralai/mistral-large-2512 |
-| mistralai/mistral-large-2512:batch | mistralai/mistral-large-4-0 | mistralai/mistral-medium-3-5 | mistralai/mistral-medium-3-5:batch |
-| mistralai/mistral-nemo | mistralai/mistral-small-24b-instruct-2501 | mistralai/mistral-small-3.1-24b-instruct | mistralai/mistral-small-3.2-24b-instruct |
-| mistralai/mistral-small-2603 | mistralai/mistral-small-2603:batch | mistralai/pixtral-large-2502 | mistralai/voxtral-small-24b-2507 |
-| moonshotai/kimi-k2.5 | moonshotai/kimi-k2.6 | moonshotai/kimi-k2.7-code | moonshotai/kimi-k3 |
-| moonshotai/kimi-k3:batch | moonshotai/kimi-k3:tee | moonshotai/kimi-k3.1-pro | moonshotai/kimi-k3.1-pro:batch |
-| ~moonshotai/kimi-latest | ~moonshotai/kimi-latest:tee | ~moonshotai/kimi-pro-latest | morph/morph-v3-fast |
+| anthropic/claude-opus-5.5 | anthropic/claude-opus-5.5:batch | anthropic/claude-opus-5.6 | ~anthropic/claude-opus-latest |
+| anthropic/claude-sonnet-4.5 | anthropic/claude-sonnet-4.6 | anthropic/claude-sonnet-4.6:batch | anthropic/claude-sonnet-5 |
+| anthropic/claude-sonnet-5:batch | anthropic/claude-sonnet-5.5 | anthropic/claude-sonnet-5.5:batch | anthropic/claude-sonnet-5.6 |
+| ~anthropic/claude-sonnet-latest | openrouter/auto-code | openrouter/auto | openrouter/auto-beta |
+| baidu/ernie-5.5-flash-preview | baidu/ernie-light-dt-1.0-intl | openrouter/bodybuilder | bytedance-seed/seed-2-1-turbo |
+| bytedance-seed/seed-2.0-lite | bytedance-seed/seed-2.0-mini | bytedance/ui-tars-1.5-7b | cohere/command-a |
+| cohere/command-a-plus | cohere/command-r-08-2024 | cohere/command-r-plus-08-2024 | cohere/command-r7b-12-2024 |
+| ~deepseek/deepseek-flash-latest | ~deepseek/deepseek-flash-latest:tee | ~deepseek/deepseek-pro-latest | deepseek/deepseek-chat |
+| deepseek/deepseek-chat-v3-0324 | deepseek/deepseek-chat-v3.1 | deepseek/deepseek-v3.1-terminus | deepseek/deepseek-v3.2 |
+| deepseek/deepseek-v3.2-exp | deepseek/deepseek-v4-flash | deepseek/deepseek-v4-flash-0731 | deepseek/deepseek-v4-flash-0731:batch |
+| ~deepseek/deepseek-v4-flash-latest | deepseek/deepseek-v4-flash-vision-exp | deepseek/deepseek-v4-pro | deepseek/deepseek-v4-pro-0813 |
+| deepseek/deepseek-v4.1-flash | deepseek/deepseek-v4.1-flash:batch | deepseek/deepseek-v4.1-flash-1017 | deepseek/deepseek-v4.1-flash-1017:batch |
+| deepseek/deepseek-v4.1-flash-1017:tee | deepseek/deepseek-v4.1-flash-1214 | deepseek/deepseek-v4.1-flash-1214:batch | deepseek/deepseek-v4.1-flash-1214:tee |
+| deepseek/deepseek-r1-0528 | elorian/glimpse | fireworks/ember-1 | openrouter/free |
+| google/gemini-2.5-flash-lite | google/gemini-2.5-pro-preview | google/gemini-3-flash-preview | google/gemini-3-flash-preview:batch |
+| google/gemini-3.1-flash-lite | google/gemini-3.1-flash-lite:batch | google/gemini-3.1-flash-lite-preview | google/gemini-3.1-pro-preview |
+| google/gemini-3.1-pro-preview:batch | google/gemini-3.1-pro-preview-customtools | google/gemini-3.5-flash | google/gemini-3.5-flash:batch |
+| google/gemini-3.5-flash-lite | google/gemini-3.5-flash-lite:batch | google/gemini-3.6-flash | google/gemini-3.6-flash:batch |
+| google/gemini-3.7-flash | google/gemini-3.7-flash:batch | google/gemini-3.8-flash | google/gemini-3.8-flash:batch |
+| google/gemini-4-argon | google/gemini-4-argon:batch | google/gemini-4-carbon | google/gemini-4-carbon:batch |
+| google/gemini-4-hydrogen | google/gemini-4-hydrogen:batch | google/gemini-4-neon | google/gemini-4-neon:batch |
+| ~google/gemini-carbon-latest | ~google/gemini-flash-latest | google/gemini-helium | google/gemini-helium:batch |
+| ~google/gemini-helium-latest | ~google/gemini-neon-latest | google/gemini-omni-1.1-flash | google/gemini-omni-1.2-flash |
+| ~google/gemini-pro-latest | google/gemma-2-27b-it | google/gemma-3-12b-it | google/gemma-3-27b-it |
+| google/gemma-3-4b-it | google/gemma-4-26b-a4b-it | google/gemma-4-26b-a4b-it:free | google/gemma-4-26b-a4b-it:tee |
+| google/gemma-4-31b-it | google/gemma-4-31b-it:free | google/gemma-4-31b-it:tee | google/lyria-3-clip-preview |
+| google/lyria-3-pro-preview | google/lyria-4 | google/gemini-2.5-flash-image | google/gemini-3.1-flash-image-preview |
+| google/gemini-3.1-flash-image | google/gemini-3.1-flash-lite-image | google/gemini-3.1-flash-lite-image:batch | google/gemini-nano-banana-2.1 |
+| google/gemini-nano-banana-2.1:batch | google/gemini-nano-banana-3 | google/gemini-3-pro-image-preview | google/gemini-3-pro-image |
+| ibm-granite/granite-4.2-8b | inclusionai/ling-3.0-flash | inclusionai/ling-3.1-flash | inclusionai/ling-3.2-air |
+| inclusionai/ling-3.2-flash | inclusionai/lingsante-3.1-air-vl | inference-net/schematron-v2-small | inference-net/schematron-v2-turbo |
+| kt/midm-k-3.0-pro | liquid/lfm-2.5-24b-a2b | liquid/lfm-3-1.7b | liquid/lfm-3-1.7b:free |
+| juice/juice-1 | meta-llama/llama-3.1-70b-instruct | meta-llama/llama-3.1-8b-instruct | meta-llama/llama-3.2-3b-instruct |
+| meta-llama/llama-3.3-70b-instruct | meta-llama/llama-4-maverick | meta-llama/llama-4-scout | meta-llama/llama-guard-4-12b |
+| meta/muse-ember | meta/muse-ember-1.1 | meta/muse-glimmer-1.5 | meta/muse-glimmer-30b |
+| meta/muse-glimmer-30b:batch | meta/muse-spark-1.1 | meta/muse-spark-1.2 | meta/muse-spark-1.3 |
+| meta/muse-spark-open | meta/muse-wonder | microsoft/phi-4 | minimax/minimax-m2.5 |
+| minimax/minimax-m2.7 | minimax/minimax-m3 | minimax/minimax-m3:batch | minimax/minimax-m3.1-flash |
+| minimax/minimax-m4 | mistralai/codestral-2508 | mistralai/codestral-2508:batch | mistralai/ministral-14b-2512 |
+| mistralai/ministral-3b-2512 | mistralai/ministral-8b-2512 | mistralai/ministral-8b-2512:batch | mistralai/mistral-5-flash |
+| mistralai/mistral-5-nano | mistralai/mistral-large-2512 | mistralai/mistral-large-2512:batch | mistralai/mistral-large-4-0 |
+| mistralai/mistral-medium-3-5 | mistralai/mistral-medium-3-5:batch | mistralai/mistral-nemo | mistralai/mistral-small-24b-instruct-2501 |
+| mistralai/mistral-small-3.1-24b-instruct | mistralai/mistral-small-3.2-24b-instruct | mistralai/mistral-small-2603 | mistralai/mistral-small-2603:batch |
+| mistralai/pixtral-large-2502 | mistralai/voxtral-small-24b-2507 | moonshotai/kimi-k2.5 | moonshotai/kimi-k2.6 |
+| moonshotai/kimi-k2.7-code | moonshotai/kimi-k3 | moonshotai/kimi-k3:batch | moonshotai/kimi-k3:tee |
+| moonshotai/kimi-k3.1-pro | moonshotai/kimi-k3.1-pro:batch | moonshotai/kimi-k3.1-pro:tee | ~moonshotai/kimi-latest |
+| ~moonshotai/kimi-latest:tee | ~moonshotai/kimi-pro-latest | ~moonshotai/kimi-pro-latest:tee | morph/morph-v3-fast |
 | morph/morph-v3-large | morph/morph-v3-large:batch | motif-technologies/motif-3 | gryphe/mythomax-l2-13b |
 | nex-agi/nex-ic | nousresearch/hermes-4-405b | nvidia/nemotron-3-nano-30b-a3b | nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free |
 | nvidia/nemotron-3-super-120b-a12b | nvidia/nemotron-3-ultra-550b-a55b | nvidia/nemotron-3-ultra-550b-a55b:free | nvidia/nemotron-3.5-lightning |
@@ -567,44 +568,45 @@ yarn dll:serve
 | openai/gpt-6-sol-pro | openai/gpt-6-sol-pro:batch | openai/gpt-6.1-sol | openai/gpt-6.1-sol:batch |
 | openai/gpt-6.1-sol-pro | openai/gpt-6.1-sol-pro:batch | openai/gpt-6.1-terra | openai/gpt-6.1-terra:batch |
 | openai/gpt-6.1-terra-pro | openai/gpt-6.1-terra-pro:batch | openai/gpt-6.2-astra | openai/gpt-6.2-astra:batch |
-| openai/gpt-6.2-astra-pro | openai/gpt-6.2-astra-pro:batch | openai/gpt-6.2-sol | openai/gpt-6.2-sol:batch |
-| openai/gpt-6.2-sol-pro | openai/gpt-6.2-sol-pro:batch | openai/gpt-6.3-astra | openai/gpt-6.3-astra:batch |
-| openai/gpt-oss-120b | openai/gpt-oss-120b:batch | openai/gpt-oss-20b | openai/gpt-oss-20b:batch |
-| openai/gpt-oss-safeguard-20b | openrouter/fusion | openrouter/pareto-code | ~unbiased/pareto-latest |
-| particle-ai/particle-1 | perceptron/perceptron-mk1 | perceptron/perceptron-mk1.5 | perplexity/sonar |
-| perplexity/sonar-deep-research | perplexity/sonar-pro | perplexity/sonar-pro-search | perplexity/sonar-reasoning-pro |
-| prime-intellect/intellect-4 | prime-intellect/intellect-4:free | prism-ml/ternary-bonsai-2-27b | prism-ml/ternary-bonsai-2-9b |
-| qwen/qwen-plus | qwen/qwen2.5-vl-72b-instruct | qwen/qwen3-14b | qwen/qwen3-235b-a22b-2507 |
-| qwen/qwen3-30b-a3b | qwen/qwen3-30b-a3b-instruct-2507 | qwen/qwen3-32b | qwen/qwen3-coder-30b-a3b-instruct |
-| qwen/qwen3-coder | qwen/qwen3-coder-flash | qwen/qwen3-coder-next | qwen/qwen3-next-80b-a3b-instruct |
-| qwen/qwen3-vl-235b-a22b-instruct | qwen/qwen3-vl-30b-a3b-instruct | qwen/qwen3-vl-8b-instruct | qwen/qwen3.5-397b-a17b |
-| qwen/qwen3.5-plus-02-15 | qwen/qwen3.5-plus-20260420 | qwen/qwen3.5-122b-a10b | qwen/qwen3.5-27b |
-| qwen/qwen3.5-27b:tee | qwen/qwen3.5-35b-a3b | qwen/qwen3.5-9b | qwen/qwen3.5-flash-02-23 |
-| qwen/qwen3.6-27b | qwen/qwen3.6-27b:tee | qwen/qwen3.6-35b-a3b | qwen/qwen3.6-flash |
-| qwen/qwen3.6-plus | qwen/qwen3.7-flash | qwen/qwen3.7-max | qwen/qwen3.7-plus |
-| qwen/qwen3.7-plus:batch | qwen/qwen3.8-2.4t-a95b | qwen/qwen3.8-27b | qwen/qwen3.8-27b:batch |
-| qwen/qwen3.8-27b:tee | qwen/qwen3.8-flash | qwen/qwen3.8-max-0902 | qwen/qwen3.8-max-0902:batch |
-| qwen/qwen3.8-max-prime | qwen/qwen3.8-omni-flash | qwen/qwen4-35b-a3b | qwen/qwen4-35b-a3b:batch |
-| qwen/qwen4-35b-a3b:tee | qwen/qwen4-max | qwen/qwen-2.5-72b-instruct | qwen/qwen-2.5-coder-32b-instruct |
-| radixark/daisyrose-27b | recursive/flint-v1.1:free | ~recursive/flint-latest:free | reflection/beam-1.0-501b-a23b |
-| rekaai/reka-edge | rekaai/reka-flash-3 | relace/relace-apply-3 | relace/relace-search |
-| ricursiveai/ripple-65b-preview | sakana/fugu-max | sakana/fugu-ultra | sakana/fugu-ultra-v2 |
-| sakana/sakana-namazu | sao10k/l3-lunaris-8b | scaledown/extract | scaledown/summarize |
-| scaledown/toolcall:free | scaledown/toolcall-fast:free | x-ai/grok-4.20 | x-ai/grok-4.20-multi-agent |
-| x-ai/grok-4.3 | x-ai/grok-4.3:batch | x-ai/grok-4.5 | x-ai/grok-4.6 |
-| x-ai/grok-4.6:batch | x-ai/grok-4.7 | x-ai/grok-4.7:batch | stepfun/step-3.7-flash |
-| stepfun/step-5 | tencent/hy-mt2-1.8b | tencent/hy-mt2-30b-a3b | tencent/hy-mt2-7b |
-| tencent/hy4 | tencent/hy4-flash | thedrummer/cydonia-24b-v4.1 | thedrummer/skyfall-36b-v2 |
-| thedrummer/unslopnemo-12b | thinkingmachines/inkling | thinkingmachines/inkling-2-mini | thinkingmachines/inkling-2-mini:tee |
-| thinkingmachines/inkling-2-small | thinkingmachines/inkling-2-small:tee | thinkingmachines/inkling-small | thinkingmachines/inkling-small:batch |
-| tngtech/deepseek-r1t2-chimera | typesafe/jev-router | upstage/solar-mini-4-5 | upstage/solar-pro4 |
-| upstage/solar-pro-4-contributor | cognitivecomputations/dolphin-mistral-24b-venice-edition | writer/palmyra-x5 | ~x-ai/grok-latest |
-| xiaomi/mimo-v2.6-flash | xiaomi/mimo-v2.6-flash-mopd | xiaomi/mimo-v2.6-pro | xiaomi/mimo-v2.6-pro-ultraspeed |
-| z-ai/glm-4.5-air | z-ai/glm-4.6 | z-ai/glm-4.6v | z-ai/glm-4.7 |
-| z-ai/glm-4.7-flash | z-ai/glm-5 | z-ai/glm-5.1 | z-ai/glm-5.1:tee |
-| z-ai/glm-5.2 | z-ai/glm-5.3 | z-ai/glm-5.3:batch | z-ai/glm-5.3:free |
-| z-ai/glm-5.3-flash | z-ai/glm-5.3-flash:batch | z-ai/glm-5.3-flash:tee | z-ai/glm-5.3-flashx |
-| z-ai/glm-5.3-flashx-legal | z-ai/glm-5.3-prime | z-ai/glm-5.4 | z-ai/glm-5v-turbo |
-| ~z-ai/glm-flash-latest | ~z-ai/glm-flash-latest:tee | ~z-ai/glm-latest | ~z-ai/glm-latest:free |
+| openai/gpt-6.2-astra-pro | openai/gpt-6.2-astra-pro:batch | openai/gpt-6.2-cyber | openai/gpt-6.2-sol |
+| openai/gpt-6.2-sol:batch | openai/gpt-6.2-sol-pro | openai/gpt-6.2-sol-pro:batch | openai/gpt-6.3-astra |
+| openai/gpt-6.3-astra:batch | openai/gpt-oss-120b | openai/gpt-oss-120b:batch | openai/gpt-oss-20b |
+| openai/gpt-oss-20b:batch | openai/gpt-oss-safeguard-20b | openrouter/fusion | openrouter/pareto-code |
+| ~unbiased/pareto-latest | particle-ai/particle-1 | perceptron/perceptron-mk1 | perceptron/perceptron-mk1.5 |
+| perplexity/sonar | perplexity/sonar-deep-research | perplexity/sonar-pro | perplexity/sonar-pro-search |
+| perplexity/sonar-reasoning-pro | prime-intellect/intellect-4 | prime-intellect/intellect-4:free | prism-ml/ternary-bonsai-2-27b |
+| prism-ml/ternary-bonsai-2-9b | qwen/qwen-plus | qwen/qwen2.5-vl-72b-instruct | qwen/qwen3-14b |
+| qwen/qwen3-235b-a22b-2507 | qwen/qwen3-30b-a3b | qwen/qwen3-30b-a3b-instruct-2507 | qwen/qwen3-32b |
+| qwen/qwen3-coder-30b-a3b-instruct | qwen/qwen3-coder | qwen/qwen3-coder-flash | qwen/qwen3-coder-next |
+| qwen/qwen3-next-80b-a3b-instruct | qwen/qwen3-vl-235b-a22b-instruct | qwen/qwen3-vl-30b-a3b-instruct | qwen/qwen3-vl-8b-instruct |
+| qwen/qwen3.5-397b-a17b | qwen/qwen3.5-plus-02-15 | qwen/qwen3.5-plus-20260420 | qwen/qwen3.5-122b-a10b |
+| qwen/qwen3.5-27b | qwen/qwen3.5-27b:tee | qwen/qwen3.5-35b-a3b | qwen/qwen3.5-9b |
+| qwen/qwen3.5-flash-02-23 | qwen/qwen3.6-27b | qwen/qwen3.6-27b:tee | qwen/qwen3.6-35b-a3b |
+| qwen/qwen3.6-flash | qwen/qwen3.6-plus | qwen/qwen3.7-flash | qwen/qwen3.7-max |
+| qwen/qwen3.7-plus | qwen/qwen3.7-plus:batch | qwen/qwen3.8-2.4t-a95b | qwen/qwen3.8-27b |
+| qwen/qwen3.8-27b:batch | qwen/qwen3.8-27b:tee | qwen/qwen3.8-flash | qwen/qwen3.8-max-0902 |
+| qwen/qwen3.8-max-0902:batch | qwen/qwen3.8-max-prime | qwen/qwen3.8-omni-flash | qwen/qwen4-35b-a3b |
+| qwen/qwen4-35b-a3b:batch | qwen/qwen4-35b-a3b:tee | qwen/qwen4-max | qwen/qwen-2.5-72b-instruct |
+| qwen/qwen-2.5-coder-32b-instruct | radixark/daisyrose-27b | recursive/flint-v1.1:free | ~recursive/flint-latest:free |
+| reflection/beam-1.0-501b-a23b | rekaai/reka-edge | rekaai/reka-flash-3 | relace/relace-apply-3 |
+| relace/relace-search | ricursiveai/ripple-65b-preview | sakana/fugu-max | sakana/fugu-ultra |
+| sakana/fugu-ultra-v2 | sakana/sakana-namazu | sao10k/l3-lunaris-8b | scaledown/extract |
+| scaledown/summarize | scaledown/toolcall:free | scaledown/toolcall-fast:free | x-ai/grok-4.20 |
+| x-ai/grok-4.20-multi-agent | x-ai/grok-4.3 | x-ai/grok-4.3:batch | x-ai/grok-4.5 |
+| x-ai/grok-4.6 | x-ai/grok-4.6:batch | x-ai/grok-4.7 | x-ai/grok-4.7:batch |
+| stepfun/step-3.7-flash | stepfun/step-5 | subquadratic/subq-savant-1.5 | tencent/hy-mt2-1.8b |
+| tencent/hy-mt2-30b-a3b | tencent/hy-mt2-7b | tencent/hy4 | tencent/hy4-flash |
+| thedrummer/cydonia-24b-v4.1 | thedrummer/skyfall-36b-v2 | thedrummer/unslopnemo-12b | thinkingmachines/inkling |
+| thinkingmachines/inkling-2-mini | thinkingmachines/inkling-2-mini:tee | thinkingmachines/inkling-2-small | thinkingmachines/inkling-2-small:tee |
+| thinkingmachines/inkling-small | thinkingmachines/inkling-small:batch | tngtech/deepseek-r1t2-chimera | typesafe/jev-router |
+| upstage/solar-mini-4-5 | upstage/solar-pro4 | upstage/solar-pro-4-contributor | cognitivecomputations/dolphin-mistral-24b-venice-edition |
+| writer/palmyra-x5 | ~x-ai/grok-latest | xiaomi/mimo-v2.6-flash | xiaomi/mimo-v2.6-flash-mopd |
+| xiaomi/mimo-v2.6-pro | xiaomi/mimo-v2.6-pro-ultraspeed | z-ai/glm-4.5-air | z-ai/glm-4.6 |
+| z-ai/glm-4.6v | z-ai/glm-4.7 | z-ai/glm-4.7-flash | z-ai/glm-5 |
+| z-ai/glm-5.1 | z-ai/glm-5.1:tee | z-ai/glm-5.2 | z-ai/glm-5.3 |
+| z-ai/glm-5.3:batch | z-ai/glm-5.3:free | z-ai/glm-5.3:tee | z-ai/glm-5.3-flash |
+| z-ai/glm-5.3-flash:batch | z-ai/glm-5.3-flash:tee | z-ai/glm-5.3-flashx | z-ai/glm-5.3-flashx-legal |
+| z-ai/glm-5.3-prime | z-ai/glm-5.4 | z-ai/glm-5v-turbo | ~z-ai/glm-flash-latest |
+| ~z-ai/glm-flash-latest:tee | ~z-ai/glm-latest | ~z-ai/glm-latest:free | ~z-ai/glm-latest:tee |
 
 <!-- END_MODEL_TABLE -->

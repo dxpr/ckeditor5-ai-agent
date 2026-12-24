@@ -58,7 +58,7 @@
     "@types/sinon": "^17.0.4",
     "@typescript-eslint/eslint-plugin": "~8.38.0",
     "@typescript-eslint/parser": "^8.38.0",
-    "ckeditor5": "^46.0.0",
+    "ckeditor5": "^47.7.4",
     "eslint": "^9.32.0",
     "eslint-config-ckeditor5": "^13.0.0",
     "http-server": "^14.1.1",
@@ -108,8 +108,8 @@
     }
   },
   "dependencies": {
-    "@ckeditor/ckeditor5-core": "^46.0.0",
-    "@ckeditor/ckeditor5-utils": "^46.0.0",
+    "@ckeditor/ckeditor5-core": "^46.0.0 || ^47.7.4",
+    "@ckeditor/ckeditor5-utils": "^46.0.0 || ^47.7.4",
     "http-status-message": "^1.2.4",
     "multi-llm-ts": "^4.2.2",
     "sbd": "^1.0.19"

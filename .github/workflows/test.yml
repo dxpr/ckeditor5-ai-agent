@@ -27,7 +27,7 @@ jobs:
 
       # Install the browser that the tests run in
       - name: Install Chromium
-        run: yarn --cwd tests install && yarn --cwd tests playwright install --with-deps chromium
+        run: yarn --cwd tests install && yarn --cwd tests playwright install chromium
 
       # Run tests
       - name: Run tests

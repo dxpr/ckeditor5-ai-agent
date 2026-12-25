@@ -415,6 +415,12 @@ export default class AiAgentService {
 		const updateContentTimer = setInterval( updateContent, updateInterval );
 		try {
 			for await ( const c of stream ) {
+				// Any sign of the service means that it is still busy.
+				resetTimeout();
+				if ( ( c as any ).type === 'heartbeat' ) {
+					continue;
+				}
+
 				if ( isFirstChunk ) {
 					aiAgentContext.hideLoader( this.editor );
 					this.cancelGenerationButton( blockID, controller, llm );
@@ -429,6 +435,10 @@ export default class AiAgentService {
 					await this.processContentHelper.animatedStatusMessages( chunk.text, blockID );
 				}
 
+				if ( chunk.type === 'notice' ) {
+					aiAgentContext.showError( chunk.text, { type: 'warning' } );
+				}
+
 				// Filter out markdown code blocks and normalize content
 				const filteredText = chunk.text
 					.replace( this.FILTERED_STRINGS, '' );
@@ -436,9 +446,6 @@ export default class AiAgentService {
 				if ( chunk.type === 'content' ) {
 					contentBuffer += filteredText;
 				}
-
-				// Reset timeout when data is received
-				resetTimeout();
 			}
 		} finally {
 			clearInterval( updateContentTimer );
@@ -602,6 +609,13 @@ export default class AiAgentService {
 			return {
 				message: t( 'Authentication error. Please check your API credentials.' ),
 				options: { type: 'error' }
+			};
+		}
+
+		if ( status === 422 ) {
+			return {
+				message: t( 'I\'m sorry, but I cannot assist with that request.' ),
+				options: { type: 'warning' }
 			};
 		}
 

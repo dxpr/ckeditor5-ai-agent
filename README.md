@@ -168,6 +168,17 @@ The AiAgent plugin can be configured through the EditorConfig interface. Here ar
 
 **Note:** Only whitelisted HTML tags are allowed. Dangerous elements are always removed.
 
+### Messages from Your Endpoint
+
+An endpoint of your own (`endpointUrl`) answers with server-sent events. Next to text in the format of OpenAI chat completions, the editor understands these messages:
+
+| Message | What the editor does |
+|---------|----------------------|
+| `{"method": "agent/status", "params": {"status": "Planning the text"}}` | Shows the status in place of the text to come |
+| `{"method": "agent/notice", "params": {"message": "..."}}` | Shows a warning, for example that web search is not available |
+| `{"method": "agent/heartbeat"}` | Nothing visible: the time-out starts again |
+| `{"error": {"code": 402, "message": "..."}}` | Keeps the text so far and shows the error that belongs to the HTTP status in `code` |
+
 ### Prompt Components
 The plugin uses various prompt components to guide AI response generation. You can customize these through the `promptSettings` configuration.
 

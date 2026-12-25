@@ -149,12 +149,24 @@ export class AIApi {
 
 	/**
 	 * Reads one message of the stream.
+	 *
+	 * @throws CustomError if the service reports that the answer broke off.
 	 */
 	private readMessage( data: any ): { type: string; text: string } {
+		if ( data.error ) {
+			throw new CustomError( data.error.message ?? '', Number( data.error.code ) || 500 );
+		}
 		if ( data.method === 'agent/status' ) {
 			return { type: 'status', text: data.params.status };
 		}
-		return { type: 'content', text: data.choices[ 0 ]?.delta?.content ?? '' };
+		if ( data.method === 'agent/notice' ) {
+			return { type: 'notice', text: data.params.message };
+		}
+		if ( data.method ) {
+			// A sign of life, or something that this version does not know.
+			return { type: 'heartbeat', text: '' };
+		}
+		return { type: 'content', text: data.choices?.[ 0 ]?.delta?.content ?? '' };
 	}
 
 	/**
@@ -208,17 +220,20 @@ export class AIApi {
 								break;
 							}
 
+							let data: any;
 							try {
-								yield this.readMessage( JSON.parse( dataString ) );
+								data = JSON.parse( dataString );
 							} catch ( err ) {
 								console.warn( 'Error parsing JSON:', err );
+								continue;
 							}
+							yield this.readMessage( data );
 						}
 					}
 				}
 			}
 		} catch ( error: any ) {
-			throw new CustomError( error, error?.status );
+			throw error instanceof CustomError ? error : new CustomError( error, error?.status );
 		}
 	}
 }

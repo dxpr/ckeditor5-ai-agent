@@ -259,6 +259,9 @@ export default class AiAgentService {
 
 		const blockID = `ai-${ new Date().getTime() }`;
 		const generationStartTime = performance.now();
+		// Dispatch start and cancel events for external analytics integration;
+		// success and failure follow below.
+		this.dispatchGenerationEvent( 'start', { promptLength: prompt?.length || 0 } );
 		try {
 			let llm: LlmEngine | undefined;
 			let response;
@@ -388,8 +391,26 @@ export default class AiAgentService {
 			if ( timeoutId ) {
 				clearTimeout( timeoutId );
 			}
+			if ( this.abortGeneration ) {
+				this.dispatchGenerationEvent( 'cancel', {
+					promptLength: prompt?.length || 0,
+					cancelDurationMs: Math.round( performance.now() - generationStartTime )
+				} );
+			}
 			this.editor.disableReadOnlyMode( this.aiAgentFeatureLockId );
 		}
+	}
+
+	/**
+	 * Tells the page about a generation, for analytics kept outside the editor.
+	 *
+	 * @param name - What happened to the generation
+	 * @param detail - Figures about it; the prompt itself is never included
+	 */
+	private dispatchGenerationEvent( name: 'start' | 'cancel', detail: Record<string, number> ): void {
+		document.dispatchEvent( new CustomEvent( `dxpr:ai:generation:${ name }`, {
+			detail: { model: this.aiModel, ...detail }
+		} ) );
 	}
 
 	private async handleStreamingResponse(

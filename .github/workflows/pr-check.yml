@@ -1,4 +1,4 @@
-name: PR Check - Translations Collect
+name: PR Check - Translations
 
 on:
     pull_request:
@@ -6,7 +6,7 @@ on:
         - 1.x  # Run this action for PRs targeting the `1.x` branch
 
 jobs:
-  translations-collect:
+  translations:
     runs-on: ubuntu-latest
 
     steps:
@@ -24,6 +24,6 @@ jobs:
       - name: Install dependencies
         run: yarn install
 
-      # Run the Command
-      - name: Run Translations Collect
-        run: yarn run translations:collect
+      # Fails when a text and lang/contexts.json do not match
+      - name: Check that every text has a context for translators
+        run: yarn run translations:validate

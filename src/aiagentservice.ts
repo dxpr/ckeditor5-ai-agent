@@ -612,7 +612,7 @@ export default class AiAgentService {
 			};
 		}
 
-		if ( status === 422 ) {
+		if ( status === 451 ) {
 			return {
 				message: t( 'I\'m sorry, but I cannot assist with that request.' ),
 				options: { type: 'warning' }

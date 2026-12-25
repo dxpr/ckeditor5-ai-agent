@@ -154,7 +154,7 @@ export class AIApi {
 	 */
 	private readMessage( data: any ): { type: string; text: string } {
 		if ( data.error ) {
-			throw new CustomError( data.error.message ?? '', Number( data.error.code ) || 500 );
+			throw new CustomError( data.error.message ?? '', data.error.status ?? 500 );
 		}
 		if ( data.method === 'agent/status' ) {
 			return { type: 'status', text: data.params.status };

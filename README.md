@@ -177,7 +177,7 @@ An endpoint of your own (`endpointUrl`) answers with server-sent events. Next to
 | `{"method": "agent/status", "params": {"status": "Planning the text"}}` | Shows the status in place of the text to come |
 | `{"method": "agent/notice", "params": {"message": "..."}}` | Shows a warning, for example that web search is not available |
 | `{"method": "agent/heartbeat"}` | Nothing visible: the time-out starts again |
-| `{"error": {"code": 402, "message": "..."}}` | Keeps the text so far and shows the error that belongs to the HTTP status in `code` |
+| `{"error": {"status": 402, "message": "..."}}` | Keeps the text so far and shows the error that belongs to this HTTP status |
 
 ### Prompt Components
 The plugin uses various prompt components to guide AI response generation. You can customize these through the `promptSettings` configuration.

@@ -48,7 +48,7 @@ describe( 'AIApi', () => {
 	} );
 
 	it( 'keeps the text and reports the status when the answer breaks off', async () => {
-		const { chunks, error } = await read( word( 'Hello' ), { error: { code: 402, message: 'No credit' } } );
+		const { chunks, error } = await read( word( 'Hello' ), { error: { status: 402, message: 'No credit' } } );
 		expect( chunks ).to.deep.equal( [ { type: 'content', text: 'Hello' } ] );
 		expect( error.status ).to.equal( 402 );
 		expect( error.message ).to.equal( 'No credit' );

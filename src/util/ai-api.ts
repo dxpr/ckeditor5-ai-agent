@@ -148,6 +148,16 @@ export class AIApi {
 	}
 
 	/**
+	 * Reads one message of the stream.
+	 */
+	private readMessage( data: any ): { type: string; text: string } {
+		if ( data.method === 'agent/status' ) {
+			return { type: 'status', text: data.params.status };
+		}
+		return { type: 'content', text: data.choices[ 0 ]?.delta?.content ?? '' };
+	}
+
+	/**
 	 * Fetches a stream of AI responses from the API.
 	 *
 	 * This asynchronous generator method sends a request to the AI API and processes the response as a stream.
@@ -199,23 +209,7 @@ export class AIApi {
 							}
 
 							try {
-								const parsedData = JSON.parse( dataString );
-								let text = '';
-								let type = 'content';
-								if ( parsedData.method === 'agent/status' ) {
-									type = 'status';
-									text = parsedData.params.status;
-								} else {
-									const content = parsedData.choices[ 0 ]?.delta?.content;
-									if ( content !== null && content !== undefined ) {
-										text = content;
-									}
-								}
-
-								yield {
-									text,
-									type
-								};
+								yield this.readMessage( JSON.parse( dataString ) );
 							} catch ( err ) {
 								console.warn( 'Error parsing JSON:', err );
 							}

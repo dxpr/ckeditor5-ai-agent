@@ -1,4 +1,4 @@
-import { expect } from 'chai';
+import { describe, it, expect, afterEach } from 'vitest';
 import { AIApi } from '../../src/util/ai-api.js';
 
 describe( 'AIApi', () => {

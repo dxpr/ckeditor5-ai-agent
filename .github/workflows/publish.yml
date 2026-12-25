@@ -1,0 +1,90 @@
+name: Publish release
+
+# Runs when a GitHub release is published. Builds the package from the tag,
+# attaches the tarball to the release and publishes that same tarball to npm.
+#
+# npm trusts this workflow through trusted publishing (OIDC), so there is no
+# npm token to store or renew. The trust is configured on npmjs.com, in the
+# package settings under "Trusted publisher": GitHub Actions, organization
+# "dxpr", repository "ckeditor5-ai-agent", workflow "publish.yml".
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Existing release tag to build and publish, for example v1.4.0
+        required: true
+
+env:
+  TAG: ${{ inputs.tag || github.event.release.tag_name }}
+
+permissions:
+  contents: read
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout the release tag
+        uses: actions/checkout@v7
+        with:
+          ref: refs/tags/${{ env.TAG }}
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+
+      - name: Check that the tag matches package.json
+        run: test "$TAG" = "v$(node -p 'require("./package.json").version')"
+
+      - name: Install dependencies
+        run: yarn install
+
+      # The same steps npm publish runs from a checkout: the browser builds
+      # first, then prepublishOnly compiles src and points main at it.
+      - name: Build the package
+        run: |
+          yarn run dll:build
+          yarn run build:dist
+          yarn run prepublishOnly
+          npm pack
+
+      - name: Attach the package to the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload "$TAG" dxpr-ckeditor5-ai-agent-*.tgz --clobber
+
+      - name: Keep the package for the npm job
+        uses: actions/upload-artifact@v7
+        with:
+          name: package
+          path: dxpr-ckeditor5-ai-agent-*.tgz
+          if-no-files-found: error
+
+  npm:
+    needs: package
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          registry-url: 'https://registry.npmjs.org'
+
+      - name: Download the package
+        uses: actions/download-artifact@v8
+        with:
+          name: package
+
+      - name: Publish to npm
+        run: npm publish ./dxpr-ckeditor5-ai-agent-*.tgz --access public

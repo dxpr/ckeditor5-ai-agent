@@ -63,7 +63,6 @@
     "lint-staged": "^16.1.2",
     "stylelint": "^16.23.0",
     "stylelint-config-ckeditor5": "^13.0.0",
-    "ts-node": "^10.9.2",
     "typescript": "5.8.3",
     "webpack": "^5.101.0",
     "zod": "^4.0.14"
@@ -104,9 +103,6 @@
     }
   },
   "dependencies": {
-    "@ckeditor/ckeditor5-core": "^46.0.0 || ^47.7.4",
-    "@ckeditor/ckeditor5-utils": "^46.0.0 || ^47.7.4",
-    "http-status-message": "^1.2.4",
     "multi-llm-ts": "^4.2.2",
     "sbd": "^1.0.19"
   }

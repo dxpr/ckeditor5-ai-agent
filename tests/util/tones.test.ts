@@ -1,7 +1,6 @@
-import { expect } from 'chai';
+import { describe, it, expect, beforeEach, afterEach } from 'vitest';
 import { getAvailableTones, getToneForKey } from '../../src/util/tones.js';
-import { ClassicEditor } from '@ckeditor/ckeditor5-editor-classic';
-import { Paragraph } from '@ckeditor/ckeditor5-paragraph';
+import { ClassicEditor, Paragraph } from 'ckeditor5';
 
 describe( 'tones', () => {
 	let domElement: HTMLElement, editor: ClassicEditor;
@@ -13,6 +12,7 @@ describe( 'tones', () => {
 
 	async function createEditor( aiAgent: Record<string, unknown> ): Promise<void> {
 		editor = await ClassicEditor.create( domElement, {
+			licenseKey: 'GPL',
 			plugins: [ Paragraph ],
 			aiAgent
 		} as any );

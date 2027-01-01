@@ -1,9 +1,10 @@
 {
   "extends": "./tsconfig.json",
   "compilerOptions": {
-    "types": [
-      "@types/mocha"
-    ],
+    "types": [],
+    "paths": {
+      "ckeditor5": [ "./node_modules/ckeditor5" ]
+    },
     "sourceMap": true
   },
   "include": [

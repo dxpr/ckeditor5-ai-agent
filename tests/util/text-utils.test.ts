@@ -1,10 +1,9 @@
-import { expect } from 'chai';
+import { describe, it, expect, beforeEach, afterEach } from 'vitest';
 import {
 	removeLeadingSpaces,
 	extractEditorContent
 } from '../../src/util/text-utils.js';
-import { ClassicEditor } from '@ckeditor/ckeditor5-editor-classic';
-import { Paragraph } from '@ckeditor/ckeditor5-paragraph';
+import { ClassicEditor, Paragraph } from 'ckeditor5';
 
 describe( 'text-utils', () => {
 	describe( 'removeLeadingSpaces', () => {
@@ -22,6 +21,7 @@ describe( 'text-utils', () => {
 			document.body.appendChild( domElement );
 
 			editor = await ClassicEditor.create( domElement, {
+				licenseKey: 'GPL',
 				plugins: [
 					Paragraph
 				]
